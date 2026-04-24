@@ -14,12 +14,28 @@ target_group:
 funding_min_eur: TBD
 funding_max_eur: TBD
 co_funding_required_pct: TBD
+equity_required_notes: "Je Call-Typ unterschiedlich (RIA 100%, IA 70%, CSA 100% Förderquote laut Horizon-Europe-Standard — im konkreten Topic zu bestätigen)"
+partner_requirements: "Standard: ≥3 unabhängige Rechtspersonen aus ≥3 EU-Mitgliedstaaten/assoziierten Ländern; ≥1 davon aus einem Mitgliedstaat. Abweichungen pro Call möglich."
 deadline: rolling
 topics:
   - Klima
   - Energie
   - Mobilität
 url: https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-5-climate-energy-and-mobility_en
+application_url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home
+guidelines_url: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-8-climate-energy-and-mobility_horizon-2026-2027_en.pdf
+guidelines_synopsis: >
+  Work Programme 2026–2027, Part 8 bündelt alle Klima-, Energie- und Mobilitäts-Topics
+  von Cluster 5. Destinations decken u. a. Klimaforschung, Energiewende, nachhaltige
+  Mobilität, Städte und Industrie ab. Calls als RIA/IA/CSA mit unterschiedlichen
+  Förderquoten. Topic-spezifische Förderhöhen (meist EUR 2–15 Mio.), Deadlines und
+  TRL-Anforderungen müssen pro Call einzeln geprüft werden. Antragstellung läuft
+  über das Funding & Tenders Portal mit ECAS/EU-Login.
+announcement_url: TBD
+access_status: public
+pdf_archive_path: TBD
+why_relevant: "Flaggschiff-EU-Programm für Klimaforschung; passt für wissenschaftlich-technische Projekte mit Konsortium (PIK, Fraunhofer, Wuppertal u. ä. als Co-Partner denkbar)."
+research_completeness: partial
 tags:
   - eu
   - horizon-europe

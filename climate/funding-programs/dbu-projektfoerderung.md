@@ -13,6 +13,8 @@ target_group:
 funding_min_eur: TBD
 funding_max_eur: TBD
 co_funding_required_pct: TBD
+equity_required_notes: "Eigenanteil verpflichtend; Förderung als Anteils-, Festbetrags- oder Fehlbedarfsfinanzierung; zweckgebundener, nicht rückzahlbarer Zuschuss."
+partner_requirements: "Keine formalen Konsortialvorgaben; Einzelanträge möglich."
 deadline: rolling
 topics:
   - Nachhaltigkeitskommunikation
@@ -21,6 +23,20 @@ topics:
   - Klimaschutz (themenoffen)
   - Meeresnaturschutz (eigener Zusatzbereich)
 url: https://www.dbu.de/en/promotion/project-funding/
+application_url: https://www.dbu.de/en/promotion/project-funding/
+guidelines_url: https://www.dbu.de/app/uploads/Foerderleitlinien-Deutsche-Bundesstiftung-Umwelt.pdf
+guidelines_synopsis: >
+  Förderleitlinien gelten seit 2024/2025 und decken elf thematische Förderbereiche
+  plus eine themenoffene Schiene ab. Antragsberechtigt sind natürliche und
+  juristische Personen des privaten und öffentlichen Rechts; im Unternehmens-
+  bereich Mittelstandspriorität. Keine formale Obergrenze, Eigenanteil
+  verpflichtend. Zusätzlicher Bereich Meeresnaturschutz mit ca. 10 Mio. EUR
+  jährlich auf Basis einer 400-Mio.-EUR-Zustiftung des BMUV.
+announcement_url: TBD
+access_status: public
+pdf_archive_path: TBD
+why_relevant: "Flexibles deutsches Förderinstrument; niedrige Einstiegshürde, themenoffen, passend für Einzelanträge ohne Konsortium."
+research_completeness: partial
 tags:
   - dach
   - stiftung

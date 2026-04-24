@@ -36,7 +36,17 @@ platforms:
     followers: null
     followers_verified_at: 2026-04-23
 contact_public: TBD
+contact_found: "PIK-Pressebüro öffentlich; direkte E-Mail/Management TBD"
+affiliation_primary: "Potsdam-Institut für Klimafolgenforschung (PIK)"
+affiliation_city_country: "Potsdam, DE"
+authority_type: scientist
+primary_platform: mastodon
+primary_platform_reach: TBD
+primary_platform_reach_verified_at: 2026-04-23
+reach_notes: "AGU Climate Communication Prize 2017 (erste Auszeichnung für Nicht-US-Wissenschaftler); Alfred-Wegener-Medaille 2024 der EGU; Mitgründer der Blogs RealClimate und KlimaLounge; IPCC AR4 Lead Author; laut Uni Flensburg 1994–2013 deutscher Klimawissenschaftler mit den meisten hochzitierten Studien."
 reach_tier: mid
+why_relevant: "Zitierbare wissenschaftliche Autorität für Antragstexte und Kampagnen; passt für Formate mit Tiefe (Podcast, Interview, Gastbeitrag), nicht für reichweitengetriebene Social-Kampagnen."
+research_completeness: partial
 tags:
   - dach
   - wissenschaft

@@ -16,8 +16,15 @@ key_people:
   - name: Christoph Bals
     role: Mitgründer (1991); aktuelle Rolle zu prüfen
     source: https://en.wikipedia.org/wiki/Germanwatch
+city_country: "Bonn & Berlin, DE"
+affiliation_primary: TBD
+authority_type: activist
+contact_found: "Allgemeine Kontaktseite germanwatch.org; direkte Ansprechperson TBD"
+partner_fit_notes: "Guter NGO-Partner für Advocacy-/Dissemination-WPs; eigene Flagship-Formate (CCPI, Climate Risk Index) als Ko-Produktions-Vehikel geeignet"
 partner_potential: high
 funding_role: both
+why_relevant: "Starker Advocacy-Partner in deutscher und europäischer Klimapolitik mit etablierten Flagship-Publikationen für Agenda-Setting."
+research_completeness: partial
 tags:
   - dach
   - ngo

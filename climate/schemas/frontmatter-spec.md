@@ -11,6 +11,12 @@ NoCoDB-kompatibel), Feldwerte und Fließtext sind **deutsch**.
 3. Jedes Dokument trägt ein `last_verified`-Datum (ISO 8601).
 4. Änderungen mit neuem Verifikationsdatum aktualisieren.
 5. Zitate aus Quellen immer als `>`-Blockzitat mit Quellenverweis.
+6. **Sackgassen explizit dokumentieren**: Wenn Portal gesperrt, Login verlangt
+   oder PDF nicht auffindbar ist, wird das in `access_status` + im Abschnitt
+   "Offene Punkte" festgehalten. Kein stilles Scheitern.
+7. **Teilinformationen sind wertvoll**: Lieber ein `partial`-Eintrag mit
+   belegten Fakten als ein leerer Eintrag oder ein halluzinierter
+   Volldatensatz. Der Status `research_completeness` macht das sichtbar.
 
 ---
 
@@ -24,6 +30,8 @@ NoCoDB-kompatibel), Feldwerte und Fließtext sind **deutsch**.
 | `last_verified` | date       | ja      | ISO 8601 (YYYY-MM-DD)                              |
 | `sources`       | list       | ja      | Liste aus `{url, title, accessed}`                 |
 | `tags`          | list       | nein    | Freie Tags für Kategorisierung und Filter          |
+| `research_completeness` | enum | ja   | `stub` (Name + 1 Quelle) \| `partial` (Kernfelder belegt, Lücken bekannt) \| `verified` (alle Pflichtfelder belegt) |
+| `why_relevant`  | string     | ja      | 1–3 Sätze evidenzbasierte Kernbegründung: warum relevant für uns |
 
 ## Stakeholder (`entity_type: stakeholder`)
 
@@ -34,8 +42,13 @@ NoCoDB-kompatibel), Feldwerte und Fließtext sind **deutsch**.
 | `website`            | url    | ja      | Offizielle Website                                         |
 | `focus_areas`        | list   | ja      | z. B. `["Klimapolitik", "Energiewende"]`                   |
 | `key_people`         | list   | nein    | Namen + Rolle (nur mit Quelle!)                            |
+| `affiliation_primary`| string | nein    | Haupt-Trägerschaft / Dachverband, falls zutreffend         |
+| `city_country`       | string | nein    | Ort, Land (z. B. `Potsdam, DE`)                            |
+| `contact_found`      | string | nein    | Was wir an Kontakt haben: E-Mail, Pressestelle, Formular-URL, "nichts" |
+| `partner_fit_notes`  | string | nein    | Passung zu typischen EU-/BMBF-Konsortien (kurz)            |
 | `partner_potential`  | enum   | nein    | `high` \| `medium` \| `low` \| `unknown`                   |
 | `funding_role`       | enum   | nein    | `funder` \| `grantee` \| `both` \| `none` \| `unknown`     |
+| `authority_type`     | enum   | nein    | `activist` \| `scientist` \| `journalist` \| `author` \| `policy_maker` \| `business_leader` \| `educator` \| `institutional` |
 
 ## Funding Program (`entity_type: funding_program`)
 
@@ -48,25 +61,40 @@ NoCoDB-kompatibel), Feldwerte und Fließtext sind **deutsch**.
 | `funding_min_eur`            | number  | nein    | Mindest-Fördersumme in EUR                          |
 | `funding_max_eur`            | number  | nein    | Höchst-Fördersumme in EUR                           |
 | `co_funding_required_pct`    | number  | nein    | Eigenanteil in Prozent                              |
+| `equity_required_notes`      | string  | nein    | Freitext-Beschreibung des Eigenmittelbedarfs (wenn nicht nur %) |
+| `partner_requirements`       | string  | nein    | Strukturanforderungen, z. B. "≥3 unabhängige Rechtspersonen aus ≥3 EU/assoziierten Ländern" |
 | `deadline`                   | date    | nein    | Nächste Frist (ISO 8601) oder `rolling`             |
 | `topics`                     | list    | ja      | Klimathemen, auf die das Programm passt             |
-| `url`                        | url     | ja      | Programmseite                                       |
+| `url`                        | url     | ja      | Programm-/Landingseite                              |
+| `application_url`            | url     | nein    | Einreichportal (dort, wo man Antrag abschickt)      |
+| `guidelines_url`             | url     | nein    | Richtlinien / Leitfaden / Work Programme (PDF oder HTML) |
+| `guidelines_synopsis`        | string  | nein    | 5–10 Zeilen Kurzfassung der Guidelines              |
+| `announcement_url`           | url     | nein    | Ankündigung / Pressemitteilung (meist auch dann zugänglich, wenn Portal gesperrt) |
+| `announcement_synopsis`      | string  | nein    | 5–10 Zeilen Kurzfassung aus Ankündigung             |
+| `access_status`              | enum    | ja      | `public` \| `registration_required` \| `login_blocked` \| `pdf_only` \| `unknown` |
+| `pdf_archive_path`           | string  | nein    | Pfad in `climate/sources/pdfs/`, falls PDF lokal archiviert |
 
 ## Influencer (`entity_type: influencer`)
 
-| Feld                 | Typ    | Pflicht | Beschreibung                                        |
-|----------------------|--------|---------|-----------------------------------------------------|
-| `role`               | string | ja      | z. B. `Aktivistin`, `Wissenschaftskommunikator`     |
-| `country`            | string | ja      | ISO 3166-1 alpha-2                                  |
-| `languages`          | list   | ja      | ISO 639-1 (`de`, `en`)                              |
-| `platforms`          | list   | ja      | Liste aus `{platform, handle, followers, url, followers_verified_at}` |
-| `affiliations`       | list   | nein    | Organisationen (nur mit Quelle)                     |
-| `contact_public`     | url    | nein    | Öffentliche Anfrage-URL (Management, Pressekontakt) |
-| `reach_tier`         | enum   | nein    | `mass` (>1M) \| `mid` (100k–1M) \| `niche` (<100k)  |
+| Feld                     | Typ    | Pflicht | Beschreibung                                        |
+|--------------------------|--------|---------|-----------------------------------------------------|
+| `role`                   | string | ja      | z. B. `Aktivistin`, `Wissenschaftskommunikator`     |
+| `country`                | string | ja      | ISO 3166-1 alpha-2                                  |
+| `languages`              | list   | ja      | ISO 639-1 (`de`, `en`)                              |
+| `affiliation_primary`    | string | nein    | Wichtigste Organisation (Uni, Institut, NGO)        |
+| `affiliation_city_country`| string | nein   | Ort / Land der Hauptwirkungsstätte                  |
+| `authority_type`         | enum   | ja      | `activist` \| `scientist` \| `journalist` \| `author` \| `policy_maker` \| `business_leader` \| `educator` |
+| `primary_platform`       | enum   | nein    | Plattform mit der **höchsten** belegten Reichweite — eine auswählen |
+| `primary_platform_reach` | number | nein    | Genau eine belastbare Zahl für primary_platform     |
+| `primary_platform_reach_verified_at` | date | nein | Datum der Verifikation dieser Zahl            |
+| `reach_notes`            | string | nein    | Freitext für weitere Metriken (Bestseller, TED-Views, Sendereichweite) |
+| `platforms`              | list   | nein    | Vollständige Plattform-Liste, wo vorhanden          |
+| `contact_found`          | string | nein    | Was wir an Kontakt haben: Agent, Pressestelle, nichts |
+| `contact_public`         | url    | nein    | Öffentliche Anfrage-URL                             |
 
-Follower-Zahlen veralten sehr schnell. Deshalb pro Plattform ein eigenes
-`followers_verified_at`-Datum. Wenn > 90 Tage alt, nicht mehr zitieren,
-sondern neu verifizieren.
+Follower-Zahlen veralten schnell. `primary_platform_reach_verified_at` ist
+Pflicht, sobald eine Zahl eingetragen wird. Bei > 90 Tagen gilt die Zahl als
+veraltet und muss neu verifiziert werden.
 
 ## Partner Organization (`entity_type: partner_org`)
 
@@ -103,3 +131,16 @@ sources:
     title: "PIK — Profile"
     accessed: 2026-04-23
 ```
+
+## Beispiel für Sackgasse
+
+```yaml
+access_status: login_blocked
+guidelines_url: https://ec.europa.eu/…/guidelines.pdf
+guidelines_synopsis: "Nicht zugänglich — 403. Zusammenfassung basiert ausschließlich auf announcement_url."
+announcement_url: https://ec.europa.eu/…/press-release
+```
+
+Im Markdown-Body unter "Offene Punkte": *"Guidelines-PDF nur mit ECAS-Login.
+Kern-Infos (Fördersumme, Konsortialregeln) aus Pressemitteilung übernommen,
+Detail-Konditionen vor Antragstellung auf EU-Portal nachschlagen."*

@@ -29,7 +29,17 @@ platforms:
     followers: null
     followers_verified_at: 2026-04-23
 contact_public: TBD
+contact_found: "Öffentlicher Anfrage-/Management-Kontakt TBD; mutmaßlich über Buchverlag und/oder FFF Deutschland"
+affiliation_primary: "Fridays for Future Deutschland"
+affiliation_city_country: "Berlin/Hamburg, DE"
+authority_type: activist
+primary_platform: instagram
+primary_platform_reach: TBD
+primary_platform_reach_verified_at: 2026-04-23
+reach_notes: "Vier Bestseller-Bücher (laut Wikipedia); Spotify-Podcast '1,5 Grad'; TED-Speaker; Interviews in Harvard International Review und internationalen Medien. Konkrete Follower-Zahlen auf Instagram/TikTok nicht verifiziert → nicht zitieren bis gemessen."
 reach_tier: mass
+why_relevant: "Stärkster DACH-Multiplikator für Klimathemen in jungen Zielgruppen; Formate mit inhaltlicher Tiefe nachweislich Teil ihres Repertoires. Aktivistin, kein Werbekanal → inhaltliche Allianzen statt Produktplatzierung."
+research_completeness: partial
 tags:
   - dach
   - aktivismus

@@ -12,8 +12,15 @@ focus_areas:
   - Digitale Gesellschaft
   - Teilhabe und Zusammenhalt
 key_people: []
+city_country: "Essen, DE"
+affiliation_primary: TBD
+authority_type: institutional
+contact_found: "Kontaktformular + Pressestelle auf stiftung-mercator.de; Ansprechperson Cluster Klima TBD"
+partner_fit_notes: "Geldgeber, nicht Antragspartner; als Förderer für Projekte mit gesellschaftspolitischem Klimafokus geeignet"
 partner_potential: high
 funding_role: funder
+why_relevant: "Potenzieller Förderer für sozial gerechten Klimaschutz, Mobilitätswende und Klimakommunikation; strategisch auf DACH/Europa fokussiert → deutsche Trägerschaft antragsberechtigt."
+research_completeness: partial
 tags:
   - dach
   - stiftung

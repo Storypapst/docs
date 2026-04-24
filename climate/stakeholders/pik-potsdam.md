@@ -20,8 +20,15 @@ key_people:
   - name: Bettina Hörstrup
     role: Mitglied des Vorstands (Rolle laut Seite noch präzisieren)
     source: https://www.pik-potsdam.de/en/people/directors/board-of-directors
+city_country: "Potsdam, DE"
+affiliation_primary: Leibniz-Gemeinschaft
+authority_type: institutional
+contact_found: "Pressestelle + allgemeine Kontaktseite auf pik-potsdam.de; direkter Drittmittel-Ansprechpartner TBD"
+partner_fit_notes: "Starker EU-Konsortial-Partner (Lead oder WP-Lead in Horizon-Cluster-5-Projekten üblich)"
 partner_potential: high
 funding_role: grantee
+why_relevant: "Wissenschaftlicher Referenzpartner für Evidenz-basierte Anträge in Klimafolgenforschung; hohe mediale Sichtbarkeit unterstützt Kampagnen-Dissemination."
+research_completeness: partial
 tags:
   - dach
   - forschung
