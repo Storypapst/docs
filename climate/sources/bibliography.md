@@ -1253,3 +1253,902 @@ Eintrags in ihrem eigenen `sources:`-Block.
 - **URL**: https://de.wikipedia.org/wiki/WWF_Deutschland
 - **Typ**: Website
 - **Zugriff**: 2026-04-23
+
+
+## Publikationen — Meta-Reports & Papers
+
+### cite-climate-european-state-of-the-climate-2024-copernicus
+- **Titel**: European State of the Climate 2024 — Copernicus
+- **URL**: https://climate.copernicus.eu/esotc/2024
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-wmo-wmo-european-state-of-the-climate-2024
+- **Titel**: WMO — European State of the Climate 2024
+- **URL**: https://wmo.int/publication-series/european-state-of-climate-2024
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ecmwf-ecmwf-news-2024-esotc-published
+- **Titel**: ECMWF News — 2024 ESOTC Published
+- **URL**: https://www.ecmwf.int/en/about/media-centre/news/2025/2024-european-state-climate-report-published
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-nature-warning-of-a-forthcoming-collapse-of-the-amoc-nature-communi
+- **Titel**: Warning of a forthcoming collapse of the AMOC — Nature Communications
+- **URL**: https://www.nature.com/articles/s41467-023-39810-w
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-science-university-of-copenhagen-pressemitteilung
+- **Titel**: University of Copenhagen Pressemitteilung
+- **URL**: https://science.ku.dk/english/press/news/2023/gloomy-climate-calculation-scientists-predict-a-collapse-of-the-atlantic-ocean-current-to-happen-mid-century
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-sciencemediacentre-science-media-centre-expert-reaction-kontroverse
+- **Titel**: Science Media Centre — Expert Reaction (Kontroverse)
+- **URL**: https://www.sciencemediacentre.org/expert-reaction-to-paper-warning-of-a-collapse-of-the-atlantic-meridional-overturning-circulation
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-eea-european-climate-risk-assessment-eea-publication-page
+- **Titel**: European Climate Risk Assessment — EEA Publication Page
+- **URL**: https://www.eea.europa.eu/en/analysis/publications/european-climate-risk-assessment
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-climate-adapt-climate-adapt-eucra-overview
+- **Titel**: Climate-ADAPT — EUCRA Overview
+- **URL**: https://climate-adapt.eea.europa.eu/en/eu-adaptation-policy/key-eu-actions/european-climate-risk-assessment
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ipcc-ar6-synthesis-report-climate-change-2023-ipcc-landing-page
+- **Titel**: AR6 Synthesis Report: Climate Change 2023 — IPCC Landing Page
+- **URL**: https://www.ipcc.ch/report/ar6/syr
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ipcc-ipcc-ar6-syr-longer-report-pdf
+- **Titel**: IPCC AR6 SYR Longer Report (PDF)
+- **URL**: https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_LongerReport.pdf
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ipcc-ipcc-ar6-syr-full-volume-pdf
+- **Titel**: IPCC AR6 SYR Full Volume (PDF)
+- **URL**: https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_FullVolume.pdf
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ipcc-ipcc-ar6-wgi-climate-change-2021-the-physical-science-basis
+- **Titel**: IPCC AR6 WGI — Climate Change 2021: The Physical Science Basis
+- **URL**: https://www.ipcc.ch/report/ar6/wg1
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ipcc-ipcc-ar6-wgi-summary-for-policymakers-pdf
+- **Titel**: IPCC AR6 WGI Summary for Policymakers (PDF)
+- **URL**: https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM_final.pdf
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ipcc-ipcc-ar6-wgi-spm-html
+- **Titel**: IPCC AR6 WGI SPM (HTML)
+- **URL**: https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-thelancet-the-2024-report-of-the-lancet-countdown-the-lancet-abstract
+- **Titel**: The 2024 report of the Lancet Countdown — The Lancet Abstract
+- **URL**: https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01822-1/abstract
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-lancetcountdown-lancet-countdown-2024-report-landingpage
+- **Titel**: Lancet Countdown — 2024 Report Landingpage
+- **URL**: https://lancetcountdown.org/2024-report
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-pubmed-pubmed-pmid-39488222
+- **Titel**: PubMed PMID 39488222
+- **URL**: https://pubmed.ncbi.nlm.nih.gov/39488222
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-science-earth-beyond-six-of-nine-planetary-boundaries-science-advanc
+- **Titel**: Earth beyond six of nine planetary boundaries — Science Advances
+- **URL**: https://www.science.org/doi/10.1126/sciadv.adh2458
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-pmc-pubmed-central-volltext-pmc10499318
+- **Titel**: PubMed Central Volltext (PMC10499318)
+- **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-stockholmresilience-stockholm-resilience-centre-planetary-boundaries
+- **Titel**: Stockholm Resilience Centre — Planetary Boundaries
+- **URL**: https://www.stockholmresilience.org/research/planetary-boundaries.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-tos-rahmstorf-2024-is-the-atlantic-overturning-circulation-appro
+- **Titel**: Rahmstorf (2024): Is the Atlantic Overturning Circulation Approaching a Tipping Point? — Oceanography
+- **URL**: https://tos.org/oceanography/article/is-the-atlantic-overturning-circulation-approaching-a-tipping-point
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-tos-volltext-pdf-oceanography-vol-37-no-3
+- **Titel**: Volltext PDF (Oceanography Vol. 37, No. 3)
+- **URL**: https://tos.org/oceanography/assets/docs/37-rahmstorf.pdf
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-pik-potsdam-pik-pressemitteilung-zum-review-artikel
+- **Titel**: PIK Pressemitteilung zum Review-Artikel
+- **URL**: https://www.pik-potsdam.de/en/news/latest-news/overview-article-the-atlantic-meridional-overturning-circulation-as-a-tipping-point
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-umweltbundesamt-uba-finale-daten-2024-emissionen-um-drei-prozent-gesunken
+- **Titel**: UBA — Finale Daten 2024: Emissionen um drei Prozent gesunken
+- **URL**: https://www.umweltbundesamt.de/themen/finale-daten-fuer-2024-emissionen-um-drei-prozent
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-umweltbundesamt-uba-treibhausgasemissionen-in-deutschland-daten-bersicht
+- **Titel**: UBA — Treibhausgasemissionen in Deutschland (Daten-Übersicht)
+- **URL**: https://www.umweltbundesamt.de/daten/klima/treibhausgas-emissionen-in-deutschland
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-umweltbundesamt-uba-en-press-release-germany-on-track-for-2030
+- **Titel**: UBA EN press release — Germany on track for 2030
+- **URL**: https://www.umweltbundesamt.de/en/press/pressinformation/germany-on-track-for-2030-climate-targets
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-worldweatherattribution-wwa-rapid-attribution-fennoscandia-heatwave-july-2025
+- **Titel**: WWA Rapid Attribution — Fennoscandia Heatwave July 2025
+- **URL**: https://www.worldweatherattribution.org/intense-two-week-heatwave-in-fennoscandia-hotter-andmore-likely-due-to-climate-change
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-smhi-smhi-news-wwa-attribution-fennoscandia
+- **Titel**: SMHI News — WWA-Attribution Fennoscandia
+- **URL**: https://www.smhi.se/en/news/news/2025-08-15-global-warming-has-increased-the-likelihood-of-severe-heat-waves
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-climatecentre-red-cross-red-crescent-climate-centre-kommentar-zur-wwa-stud
+- **Titel**: Red Cross Red Crescent Climate Centre — Kommentar zur WWA-Studie
+- **URL**: https://www.climatecentre.org/15841/a-stark-reminder-of-climate-change-in-cold-climate-countries-that-arent-normally-considered-vulnerable
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+## Publikationen — NGO-Reports & Policy
+
+### cite-agora-energiewende-die-energiewende-in-deutschland-stand-der-dinge-2024-agora-e
+- **Titel**: Die Energiewende in Deutschland: Stand der Dinge 2024 — Agora Energiewende
+- **URL**: https://www.agora-energiewende.de/publikationen/die-energiewende-in-deutschland-stand-der-dinge-2024
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-agora-energiewende-bilanz-des-energiejahres-2024-und-ausblick-auf-2025
+- **Titel**: Bilanz des Energiejahres 2024 und Ausblick auf 2025
+- **URL**: https://www.agora-energiewende.de/aktuelles/bilanz-des-energiejahres-2024-und-ausblick-auf-2025
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-agora-energiewende-pressemitteilung-jahresauswertung-2024-pdf
+- **Titel**: Pressemitteilung Jahresauswertung 2024 (PDF)
+- **URL**: https://www.agora-energiewende.de/fileadmin/Projekte/2025/2024-18_DE_JAW24/2025-01-07_PM_Jahresauswertung_2024_Agora_Energiewende.pdf
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-gesetze-im-internet-ksg-bundes-klimaschutzgesetz-aktuelle-fassung-gesetze-im-int
+- **Titel**: KSG — Bundes-Klimaschutzgesetz, aktuelle Fassung (gesetze-im-internet.de)
+- **URL**: https://www.gesetze-im-internet.de/ksg/BJNR251310019.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-recht-bundesgesetzblatt-teil-i-2024-nr-235-zweites-gesetz-zur-nder
+- **Titel**: Bundesgesetzblatt Teil I, 2024 Nr. 235 — Zweites Gesetz zur Änderung des KSG
+- **URL**: https://www.recht.bund.de/bgbl/1/2024/235/VO.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-bundestag-bundestag-ndert-das-bundes-klimaschutzgesetz-26-04-2024
+- **Titel**: Bundestag ändert das Bundes-Klimaschutzgesetz (26.04.2024)
+- **URL**: https://www.bundestag.de/dokumente/textarchiv/2024/kw17-de-klimaschutzgesetz-999794
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-verfassungsblog-verfassungsblog-die-novelle-des-bundes-klimaschutzgesetzes
+- **Titel**: Verfassungsblog — Die Novelle des Bundes-Klimaschutzgesetzes
+- **URL**: https://verfassungsblog.de/novelle-bundesklimaschutzgesetz
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-eur-lex-regulation-eu-2021-1119-eur-lex-eli
+- **Titel**: Regulation (EU) 2021/1119 — EUR-Lex (ELI)
+- **URL**: https://eur-lex.europa.eu/eli/reg/2021/1119/oj/eng
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-climate-european-climate-law-european-commission
+- **Titel**: European Climate Law — European Commission
+- **URL**: https://climate.ec.europa.eu/eu-action/european-climate-law_en
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-eur-lex-european-climate-law-eur-lex-summary
+- **Titel**: European Climate Law — EUR-Lex Summary
+- **URL**: https://eur-lex.europa.eu/EN/legal-content/summary/european-climate-law.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-germanwatch-ccpi-2025-results-germanwatch
+- **Titel**: CCPI 2025 Results — Germanwatch
+- **URL**: https://www.germanwatch.org/en/91776
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-newclimate-ccpi-2025-newclimate-institute
+- **Titel**: CCPI 2025 — NewClimate Institute
+- **URL**: https://newclimate.org/resources/publications/climate-change-performance-index-2025
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ccpi-climate-change-performance-index-official-website
+- **Titel**: Climate Change Performance Index — Official Website
+- **URL**: https://ccpi.org
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-report-2023-global-tipping-points-report-2023-offizielle-report-website
+- **Titel**: Global Tipping Points Report 2023 — Offizielle Report-Website
+- **URL**: https://report-2023.global-tipping-points.org
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-global-tipping-points-global-tipping-points-projekt-landingpage
+- **Titel**: Global Tipping Points — Projekt-Landingpage
+- **URL**: https://global-tipping-points.org
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-pik-potsdam-pik-pressemitteilung-global-tipping-points-report
+- **Titel**: PIK Pressemitteilung — Global Tipping Points Report
+- **URL**: https://www.pik-potsdam.de/en/news/latest-news/500-pages-200-researchers-global-tipping-points-report-delivers-comprehensive-assessment-of-tipping-point-risks-and-societal-opportunities
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+## Publikationen — Journalismus
+
+### cite-klimareporter-wie-deutschland-sich-mit-dem-klimawandel-ver-ndern-wird-klim
+- **Titel**: Wie Deutschland sich mit dem Klimawandel verändern wird — klimareporter.de
+- **URL**: https://www.klimareporter.de/erdsystem/wie-deutschland-sich-mit-dem-klimawandel-veraendern-wird
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-de-nick-reimer-wikipedia-biografie
+- **Titel**: Nick Reimer — Wikipedia (Biografie)
+- **URL**: https://de.wikipedia.org/wiki/Nick_Reimer
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-klimareporter-klimareporter-de-startseite
+- **Titel**: klimareporter.de — Startseite
+- **URL**: https://www.klimareporter.de
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-taz-folgen-des-klimawandels-vierfache-gefahr-taz-nick-reimer-20
+- **Titel**: Folgen des Klimawandels: Vierfache Gefahr — taz (Nick Reimer, 20.02.2026)
+- **URL**: https://taz.de/Folgen-des-Klimawandels/!6156063
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-taz-alle-artikel-von-nick-reimer-taz-de
+- **Titel**: Alle Artikel von Nick Reimer — taz.de
+- **URL**: https://taz.de/Nick-Reimer/!a1374
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-taz-alle-artikel-von-bernhard-p-tter-taz-de
+- **Titel**: Alle Artikel von Bernhard Pötter — taz.de
+- **URL**: https://taz.de/Bernhard-Poetter/!a131
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-taz-das-war-s-mit-klimaschutz-die-heimlichen-klimasch-tzer-taz-k
+- **Titel**: 'Das war's mit Klimaschutz?' / 'Die heimlichen Klimaschützer' — taz-Kolumne (März 2026)
+- **URL**: https://taz.de/Gaspreis-Oelpreis-Krise/!6161979
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-taz-abschied-vom-weltretter-auf-zeit-letzte-kolumne-26-03-2026
+- **Titel**: Abschied vom Weltretter auf Zeit — Letzte Kolumne (26.03.2026)
+- **URL**: https://taz.de/Abschied-vom-Weltretter-auf-Zeit/!6166128
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-de-bernhard-p-tter-wikipedia
+- **Titel**: Bernhard Pötter — Wikipedia
+- **URL**: https://de.wikipedia.org/wiki/Bernhard_P%C3%B6tter
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+## Konferenzen
+
+### cite-klimaschutz-save-the-date-kommunale-klimakonferenz-2026-bmukn
+- **Titel**: Save the Date: Kommunale Klimakonferenz 2026 | BMUKN
+- **URL**: https://www.klimaschutz.de/de/aktuelles/veranstaltungen/save-date-kommunale-klimakonferenz-2026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-difu-kommunale-klimakonferenz-2025-difu-vorjahresausgabe-referenz
+- **Titel**: Kommunale Klimakonferenz 2025 | Difu (Vorjahresausgabe, Referenz)
+- **URL**: https://difu.de/veranstaltungen/2025-11-25/kommunale-klimakonferenz-2025
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-difu-wettbewerb-klimaaktive-kommune-2026-difu-pressemitteilung
+- **Titel**: Wettbewerb Klimaaktive Kommune 2026 | Difu Pressemitteilung
+- **URL**: https://difu.de/presse/pressemitteilungen/2026-01-07/wettbewerb-klimaaktive-kommune-2026-jetzt-bewerben
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-klimaschutz-nki-wechselt-ins-bmukn-bmukn
+- **Titel**: NKI wechselt ins BMUKN | BMUKN
+- **URL**: https://www.klimaschutz.de/de/aktuelles/meldungen/die-nationale-klimaschutzinitiative-wechselt-ins-bundesumweltministerium
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-unfccc-un-climate-change-conference-bel-m-november-2025-unfccc
+- **Titel**: UN Climate Change Conference — Belém, November 2025 | UNFCCC
+- **URL**: https://unfccc.int/cop30
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-en-2025-united-nations-climate-change-conference-wikipedia
+- **Titel**: 2025 United Nations Climate Change Conference — Wikipedia
+- **URL**: https://en.wikipedia.org/wiki/2025_United_Nations_Climate_Change_Conference
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-un-cop30-closes-with-agreement-to-step-up-support-for-developin
+- **Titel**: COP30 closes with agreement to step up support for developing countries | United Nations
+- **URL**: https://www.un.org/en/climatechange/cop30
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-cisl-cop30-bel-m-brazil-10-21-november-2025-cisl-cambridge
+- **Titel**: COP30 — Belém, Brazil, 10–21 November 2025 | CISL Cambridge
+- **URL**: https://www.cisl.cam.ac.uk/cop-climate-change-conference/cop30-belem-brazil-10-21-november-2025
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-unfccc-un-climate-change-conference-antalya-november-2026-unfccc
+- **Titel**: UN Climate Change Conference — Antalya, November 2026 | UNFCCC
+- **URL**: https://unfccc.int/cop31
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-en-2026-united-nations-climate-change-conference-wikipedia
+- **Titel**: 2026 United Nations Climate Change Conference — Wikipedia
+- **URL**: https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-e3g-t-rkiye-to-host-cop31-in-2026-australia-appointed-president
+- **Titel**: Türkiye to host COP31 in 2026 — Australia appointed President of Negotiations | E3G
+- **URL**: https://www.e3g.org/news/cop31-hosts-announced
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-climatechangenews-t-rkiye-sets-cop31-leaders-summit-and-pre-cop-dates-climate
+- **Titel**: Türkiye sets COP31 leaders' summit and pre-COP dates | Climate Change News
+- **URL**: https://www.climatechangenews.com/2026/04/14/turkiye-sets-cop31-dates-and-appoints-australian-cattle-farmer-as-youth-champion
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-dgfg-kongresse-deutsche-gesellschaft-f-r-geographie-dgfg
+- **Titel**: Kongresse — Deutsche Gesellschaft für Geographie (DGfG)
+- **URL**: https://www.dgfg.org/ueber-uns/kongresse
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-geographie-kongresse-dgfg
+- **Titel**: Kongresse | DGfG
+- **URL**: https://geographie.de/dkg
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-de-deutscher-kongress-f-r-geographie-wikipedia
+- **Titel**: Deutscher Kongress für Geographie — Wikipedia
+- **URL**: https://de.wikipedia.org/wiki/Deutscher_Kongress_f%C3%BCr_Geographie
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-dkg2023-dkg-23-frankfurt-am-main-archiv-letzte-ausgabe
+- **Titel**: DKG '23 Frankfurt am Main — Archiv letzte Ausgabe
+- **URL**: https://dkg2023.de
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-earthsystemgovernance-2025-transformations-community-earth-system-governance-confe
+- **Titel**: 2025 Transformations Community / Earth System Governance Conference, South Africa
+- **URL**: https://www.earthsystemgovernance.org/tc-esg-2025
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-transformationscommunity-tc-esg-2025-conference-sustainability-transformations-in-joh
+- **Titel**: TC/ESG 2025 Conference — Sustainability Transformations in Johannesburg
+- **URL**: https://transformationscommunity.org/tc-esg-2025-conference
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-earthsystemgovernance-annual-conferences-earth-system-governance
+- **Titel**: Annual Conferences — Earth System Governance
+- **URL**: https://www.earthsystemgovernance.org/annual-conferences
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-earthsystemgovernance-earth-system-governance-2026-bath-faq
+- **Titel**: Earth System Governance 2026 Bath — FAQ
+- **URL**: https://www.earthsystemgovernance.org/2026-bath/frequently-asked-questions
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-cinea-european-sustainable-energy-week-eusew-2026-cinea
+- **Titel**: European Sustainable Energy Week (EUSEW) 2026 | CINEA
+- **URL**: https://cinea.ec.europa.eu/news-events/events/eusew-2026-2026-06-09_en
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-energy-european-sustainable-energy-week-2026-opens-for-registration
+- **Titel**: European Sustainable Energy Week 2026 opens for registration | EU Energy
+- **URL**: https://energy.ec.europa.eu/news/european-sustainable-energy-week-2026-opens-registration-2026-04-14_en
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-sustainable-energy-week-european-sustainable-energy-week-europ-ische-kommission
+- **Titel**: European Sustainable Energy Week | Europäische Kommission
+- **URL**: https://sustainable-energy-week.ec.europa.eu/index_en
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-sustainable-energy-week-policy-conference-european-sustainable-energy-week
+- **Titel**: Policy Conference — European Sustainable Energy Week
+- **URL**: https://sustainable-energy-week.ec.europa.eu/policy-conference_en
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ccca-26-sterreichischer-klimatag-8-10-4-2026-ccca
+- **Titel**: 26. Österreichischer Klimatag, 8.-10.4.2026 | CCCA
+- **URL**: https://ccca.ac.at/events/detail/26-oesterreichische-klimatag-8-1042026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-ccca-klimatag-2026-ccca
+- **Titel**: Klimatag 2026 | CCCA
+- **URL**: https://ccca.ac.at/dialogformate/oesterreichischer-klimatag/klimatag-2026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-klimatag-portal-26-sterreichischer-klimatag-2026-anmeldeportal
+- **Titel**: 26. Österreichischer Klimatag 2026 — Anmeldeportal
+- **URL**: https://klimatag-portal.ccca.ac.at
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-klimafonds-26-sterreichischer-klimatag-klima-und-energiefonds
+- **Titel**: 26. Österreichischer Klimatag | Klima- und Energiefonds
+- **URL**: https://www.klimafonds.gv.at/event/26-oesterreichischer-klimatag
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-deutsches-klima-konsortium-dkk-jahrestagung-2026-deutsches-klima-konsortium
+- **Titel**: DKK-Jahrestagung 2026 | Deutsches Klima-Konsortium
+- **URL**: https://www.deutsches-klima-konsortium.de/news/dkk-jahrestagung-2026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-dkkv-dkk-jahrestagung-2026-klimaanpassung-sozial-gerecht-gestalte
+- **Titel**: DKK-Jahrestagung 2026: Klimaanpassung sozial gerecht gestalten | DKKV
+- **URL**: https://dkkv.org/veranstaltungen/dkk-jahrestagung-2026-klimaanpassung-sozial-gerecht-gestalten
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-umweltbundesamt-dkk-jahrestagung-2026-klimaanpassung-soziale-gerechtigkeit-u
+- **Titel**: DKK-Jahrestagung 2026 — Klimaanpassung & soziale Gerechtigkeit | UBA
+- **URL**: https://www.umweltbundesamt.de/service/termine/dkk-jahrestagung-2026-klimaanpassung-soziale
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-deutsches-klima-konsortium-anmeldung-zur-dkk-jahrestagung-2026-dkk
+- **Titel**: Anmeldung zur DKK-Jahrestagung 2026 | DKK
+- **URL**: https://www.deutsches-klima-konsortium.de/anmeldung-zur-dkk-jahrestagung-2026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-re-publica-save-the-date-re-publica-26-18-20-may-2026
+- **Titel**: SAVE THE DATE: re:publica 26 | 18–20 May 2026
+- **URL**: https://re-publica.com/en/news/save-date-republica-26-18-20-may-2026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-re-publica-call-for-participation-re-publica
+- **Titel**: Call for Participation | re:publica
+- **URL**: https://re-publica.com/en/cfp-berlin
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-cdn-the-rp26-ticket-shop-is-open-re-publica
+- **Titel**: The #rp26 ticket shop is open! | re:publica
+- **URL**: https://cdn.re-publica.com/en/news/rp26-ticket-shop-open
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-re-publica-tickets-re-publica
+- **Titel**: Tickets | re:publica
+- **URL**: https://re-publica.com/en/tickets
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-bafu-climate-forum-switzerland-2025-05-06-2025-bafu
+- **Titel**: Climate Forum Switzerland 2025 (05.06.2025) | BAFU
+- **URL**: https://www.bafu.admin.ch/bafu/en/home/topics/climate/events/forum-klima-schweiz-2025.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-nccs-climate-forum-switzerland-nccs
+- **Titel**: Climate Forum Switzerland | NCCS
+- **URL**: https://www.nccs.admin.ch/nccs/en/home/the-nccs/networking/climate-forum-switzerland.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-c2sm-climate-ch2025-switzerland-s-future-climate-launch-04-11-202
+- **Titel**: Climate CH2025: Switzerland's future climate (Launch 04.11.2025, ETH) | C2SM
+- **URL**: https://c2sm.ethz.ch/events/climate-ch2025-launch-event-en.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-climateweekzurich-climate-week-zurich-4-9-may-2026
+- **Titel**: Climate Week Zurich | 4–9 May 2026
+- **URL**: https://www.climateweekzurich.org
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-akademien-schweiz-climate-swiss-academies-of-arts-and-sciences
+- **Titel**: Climate | Swiss Academies of Arts and Sciences
+- **URL**: https://akademien-schweiz.ch/en/themen/nachhaltige-entwicklung/climate
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-tyndall-tyndall-centre-for-climate-change-research
+- **Titel**: Tyndall Centre for Climate Change Research
+- **URL**: https://tyndall.ac.uk
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-tyndall-the-complete-climate-research-calendar-for-2026-tyndall-cent
+- **Titel**: The complete climate research calendar for 2026 | Tyndall Centre
+- **URL**: https://tyndall.ac.uk/news/the-complete-climate-research-calendar-for-2026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-en-tyndall-centre-wikipedia
+- **Titel**: Tyndall Centre — Wikipedia
+- **URL**: https://en.wikipedia.org/wiki/Tyndall_Centre
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-uea-tyndall-centre-the-critical-decade-for-climate-action-confer
+- **Titel**: Tyndall Centre — The Critical Decade for Climate Action Conference (UEA)
+- **URL**: https://www.uea.ac.uk/climate/tyndall-centre-the-critical-decade-for-climate-action-conference
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-worldbiodiversityforum-world-biodiversity-forum
+- **Titel**: World Biodiversity Forum
+- **URL**: https://worldbiodiversityforum.org
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-worldbiodiversityforum-wbf-2026-registration
+- **Titel**: WBF 2026 — Registration
+- **URL**: https://worldbiodiversityforum.org/registration
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-davos-world-biodiversity-forum-2026-davos-destination
+- **Titel**: World Biodiversity Forum 2026 | Davos Destination
+- **URL**: https://www.davos.ch/en/experience/events/world-biodiversity-forum-2026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-mountainresearchinitiative-world-biodiversity-forum-2026-mri
+- **Titel**: World Biodiversity Forum 2026 — MRI
+- **URL**: https://mountainresearchinitiative.org/events/world-biodiversity-forum-2026
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+## Journalist:innen
+
+### cite-klimareporter-ber-klimareporter-redaktion-und-mitgr-nder
+- **Titel**: Über klimareporter° — Redaktion und Mitgründer
+- **URL**: https://klimareporter.de/ueber-klimareporter
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-kiwi-verlag-kiepenheuer-witsch-autorenseite-nick-reimer
+- **Titel**: Kiepenheuer & Witsch — Autorenseite Nick Reimer
+- **URL**: https://www.kiwi-verlag.de/autor/nick-reimer-4000565
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-kiwi-verlag-kiepenheuer-witsch-deutschland-2050-staud-reimer-2021
+- **Titel**: Kiepenheuer & Witsch — Deutschland 2050 (Staud/Reimer, 2021)
+- **URL**: https://www.kiwi-verlag.de/buch/toralf-staud-nick-reimer-deutschland-2050-9783462000689
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-freitag-der-freitag-autorenseite-nick-reimer
+- **Titel**: der Freitag — Autorenseite Nick Reimer
+- **URL**: https://www.freitag.de/autoren/nick-reimer
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-oekom-oekom-verlag-autorenseite-nick-reimer
+- **Titel**: oekom verlag — Autorenseite Nick Reimer
+- **URL**: https://www.oekom.de/person/nick-reimer-802
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-perlentaucher-perlentaucher-werk-bersicht-nick-reimer
+- **Titel**: Perlentaucher — Werkübersicht Nick Reimer
+- **URL**: https://www.perlentaucher.de/autor/nick-reimer.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-table-table-briefings-profilseite-bernhard-p-tter
+- **Titel**: Table.Briefings — Profilseite Bernhard Pötter
+- **URL**: https://table.media/ueber-uns/bernhard-poetter
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-table-climate-table-table-briefings-bersicht
+- **Titel**: Climate.Table (Table.Briefings) — Übersicht
+- **URL**: https://table.media/en/climate
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-dfjv-fachjournalist-dfjv-interview-mit-bernhard-p-tter-zu-table-m
+- **Titel**: Fachjournalist (DFJV) — Interview mit Bernhard Pötter zu Table.Media
+- **URL**: https://www.dfjv.de/publikationen/fachjournalist/interview-table-media-fachjournalismus-entscheidungstraeger-bernhard-poetter
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-piper-piper-autorenseite-bernhard-p-tter-b-cher
+- **Titel**: Piper — Autorenseite Bernhard Pötter (Bücher)
+- **URL**: https://www.piper.de/autoren/bernhard-poetter-3081
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-kress-kress-bernhard-p-tter-leitet-climate-table-redaktion
+- **Titel**: kress — Bernhard Pötter leitet Climate.Table-Redaktion
+- **URL**: https://kress.de/news/detail/beitrag/150285-neuer-newsletter-von-table-media-bernhard-poetter-leitet-die-redaktion.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-droemer-knaur-droemer-knaur-autorenseite-petra-pinzler
+- **Titel**: Droemer Knaur — Autorenseite Petra Pinzler
+- **URL**: https://www.droemer-knaur.de/autor/petra-pinzler-3002518
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-droemer-knaur-droemer-knaur-vier-f-rs-klima-pinzler-wessel
+- **Titel**: Droemer Knaur — Vier fürs Klima (Pinzler/Wessel)
+- **URL**: https://www.droemer-knaur.de/buch/petra-pinzler-guenther-wessel-vier-fuers-klima-9783426277324
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-mpifg-mpifg-petra-pinzler-ist-journalist-in-residence-im-fr-hjahr
+- **Titel**: MPIfG — Petra Pinzler ist Journalist in Residence im Frühjahr 2024
+- **URL**: https://www.mpifg.de/1260387/2024-02-20-pinzler-jir
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-gppi-global-public-policy-institute-profil-petra-pinzler
+- **Titel**: Global Public Policy Institute — Profil Petra Pinzler
+- **URL**: https://gppi.net/team/petra-pinzler
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-amazon-herder-amazon-auch-das-noch-buch-zum-zeit-krisenpodcast-pinz
+- **Titel**: Herder / Amazon — Auch das noch! Buch zum ZEIT-Krisenpodcast (Pinzler/Schmitt)
+- **URL**: https://www.amazon.de/Auch-das-noch-freundliche-ZEIT-Krisenpodcast/dp/3451397943
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-weltethos-institut-weltethos-institut-besprechung-vier-f-rs-klima-erw-hnt-umwel
+- **Titel**: Weltethos-Institut — Besprechung Vier fürs Klima (erwähnt Umweltmedienpreis 2018)
+- **URL**: https://weltethos-institut.org/blog/allgemein/petra-pinzler-und-guenther-wessel-vier-fuers-klima
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-greentalents-green-talents-profil-christiane-grefe-die-zeit
+- **Titel**: Green Talents — Profil Christiane Grefe (DIE ZEIT)
+- **URL**: https://www.greentalents.de/christiane-grefe.php
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-baumev-b-a-u-m-e-v-preistr-gerin-christiane-grefe-die-zeit
+- **Titel**: B.A.U.M. e. V. — Preisträgerin Christiane Grefe (DIE ZEIT)
+- **URL**: https://www.baumev.de/News/9484/ChristianeGrefeDIEZEIT.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-kunstmann-kunstmann-autorenseite-christiane-grefe
+- **Titel**: Kunstmann — Autorenseite Christiane Grefe
+- **URL**: https://www.kunstmann.de/autor/christiane-grefe-561/p-0
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-kunstmann-kunstmann-global-gardening-2016
+- **Titel**: Kunstmann — Global Gardening (2016)
+- **URL**: https://www.kunstmann.de/buch/christiane_grefe-global_gardening-9783956140600/t-0
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-arvelle-der-grund-grefe-busse-2024-werkbeschreibung
+- **Titel**: Der Grund (Grefe/Busse, 2024) — Werkbeschreibung
+- **URL**: https://www.arvelle.de/Buch/Der-Grund-Christiane-Grefe-Tanja-Busse-ISBN-3956145852/art/95614585A
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-koerber-stiftung-k-rber-stiftung-gespr-ch-mit-christiane-grefe-zu-bio-konomie
+- **Titel**: Körber-Stiftung — Gespräch mit Christiane Grefe zu Bioökonomie
+- **URL**: https://koerber-stiftung.de/en/media/biobasiert--rettet-uns-die-biokonomie--christiane-grefe-
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-open-spotify-zeit-krisenpodcast-auch-das-noch
+- **Titel**: Spotify — ZEIT-Krisenpodcast Auch das noch?
+- **URL**: https://open.spotify.com/show/5BAc0R8mUyUT4SNfl5r4Un
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-tagesspiegel-tagesspiegel-autorenseite-profil-stefan-schmitt
+- **Titel**: Tagesspiegel — Autorenseite / Profil Stefan Schmitt
+- **URL**: https://www.tagesspiegel.de/autoren/stefan-schmitt
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-amazon-dtv-amazon-von-der-digitaldemenz-zum-infoveganer-schmitt
+- **Titel**: dtv / Amazon — Von der Digitaldemenz zum Infoveganer (Schmitt)
+- **URL**: https://www.amazon.de/Von-Digitaldemenz-zum-Infoveganer-erkl%C3%A4rt/dp/3423280328
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-tu-dortmund-tu-dortmund-vortrag-die-zeit-zu-gast-bei-die-wissensmacher-p
+- **Titel**: TU Dortmund — Vortrag 'DIE ZEIT zu Gast bei Die Wissensmacher' (Profil Schmitt)
+- **URL**: https://www.tu-dortmund.de/veranstaltungsdetail/die-zeit-zu-gast-bei-die-wissensmacher-46623
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-susannegoetze-susanne-g-tze-offizielle-website-biografie
+- **Titel**: Susanne Götze — offizielle Website / Biografie
+- **URL**: https://susannegoetze.de
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-susannegoetze-susanne-g-tze-ber-mich-biografie-bibliografie-preise
+- **Titel**: Susanne Götze — Über mich (Biografie, Bibliografie, Preise)
+- **URL**: https://susannegoetze.de/ueber-susanne-goetze
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-oekom-oekom-verlag-autorenseite-susanne-g-tze
+- **Titel**: oekom verlag — Autorenseite Susanne Götze
+- **URL**: https://www.oekom.de/person/susanne-goetze-57
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-piper-piper-die-klimaschmutzlobby-g-tze-joeres-2020
+- **Titel**: Piper — Die Klimaschmutzlobby (Götze/Joeres, 2020)
+- **URL**: https://www.piper.de/buecher/die-klimaschmutzlobby-isbn-978-3-492-31502-9
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-sozphil-universit-t-leipzig-spiegel-rechercheurin-susanne-g-tze-vorl
+- **Titel**: Universität Leipzig — SPIEGEL-Rechercheurin Susanne Götze (Vorlesung 2024)
+- **URL**: https://www.sozphil.uni-leipzig.de/institut-fuer-kommunikations-und-medienwissenschaft/newsdetail/artikel/spiegel-rechercheurin-susanne-goetze-ueber-die-klimaschmutzlobby-2024-01-24
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-dfjv-fachjournalist-dfjv-interview-mit-susanne-g-tze-ressort-umwe
+- **Titel**: Fachjournalist (DFJV) — Interview mit Susanne Götze (Ressort Umwelt & Natur)
+- **URL**: https://www.dfjv.de/publikationen/fachjournalist/ressort-umwelt-natur-ein-thema-fuer-die-zukunft-ist-gruene-luegen-aufzudecken
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-rowohlt-rowohlt-autorenseite-susanne-g-tze
+- **Titel**: Rowohlt — Autorenseite Susanne Götze
+- **URL**: https://www.rowohlt.de/autor/susanne-goetze-35132
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-klimareporter-klimareporter-autorenseite-joachim-wille
+- **Titel**: klimareporter° — Autorenseite Joachim Wille
+- **URL**: https://klimareporter.de/joachim-wille
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-klimareporter-klimareporter-umweltpreis-f-r-chefredakteur-joachim-wille-he
+- **Titel**: klimareporter° — Umweltpreis für Chefredakteur Joachim Wille (Hessischer Journalistenpreis 2023)
+- **URL**: https://www.klimareporter.de/gesellschaft/umweltpreis-fuer-klimareporter-chefredakteur-joachim-wille
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-die-zeitungen-die-zeitungen-de-umweltpreis-f-r-fr-autor-joachim-wille
+- **Titel**: die-zeitungen.de — Umweltpreis für FR-Autor Joachim Wille
+- **URL**: https://www.die-zeitungen.de/aktuelles/news/article/news/umweltpreis-fuer-fr-autor-joachim-wille.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-erneuerbare-energien-aktuell-erneuerbare-energien-aktuell-interview-mit-joachim-wille
+- **Titel**: Erneuerbare Energien Aktuell — Interview mit Joachim Wille
+- **URL**: https://erneuerbare-energien-aktuell.de/gaeste/unabhaengiger-klimajournalismus-joachim-wille-im-interview
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-muckrack-muck-rack-joachim-wille-frankfurter-rundschau
+- **Titel**: Muck Rack — Joachim Wille (Frankfurter Rundschau)
+- **URL**: https://muckrack.com/joachim-wille
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-karinfinkenzeller-karin-finkenzeller-offizielle-website-themen-preise
+- **Titel**: Karin Finkenzeller — offizielle Website / Themen / Preise
+- **URL**: https://karinfinkenzeller.de
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-handelsblatt-handelsblatt-autorenseite-karin-finkenzeller
+- **Titel**: Handelsblatt — Autorenseite Karin Finkenzeller
+- **URL**: https://www.handelsblatt.com/autoren/finkenzeller-karin/19808500.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-wiwo-wirtschaftswoche-autorenseite-karin-finkenzeller
+- **Titel**: WirtschaftsWoche — Autorenseite Karin Finkenzeller
+- **URL**: https://www.wiwo.de/autoren/finkenzeller-karin/19808500.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-wiwo-wirtschaftswoche-kurzprofil-m-nchen-paris-karin-finkenzeller
+- **Titel**: WirtschaftsWoche — Kurzprofil 'München / Paris' Karin Finkenzeller
+- **URL**: https://www.wiwo.de/karin-finkenzeller/7187022.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-muckrack-muck-rack-profil-karin-finkenzeller-faz-die-zeit-u-a
+- **Titel**: Muck Rack — Profil Karin Finkenzeller (FAZ, Die Zeit u. a.)
+- **URL**: https://muckrack.com/karin-finkenzeller
+- **Typ**: Website
+- **Zugriff**: 2026-04-23
+
+### cite-wiwo-wirtschaftswoche-die-suche-nach-dem-wasserstoff-schatz-finke
+- **Titel**: WirtschaftsWoche — 'Die Suche nach dem Wasserstoff-Schatz' (Finkenzeller)
+- **URL**: https://www.wiwo.de/my/unternehmen/industrie/energie-die-suche-nach-dem-wasserstoff-schatz/29944150.html
+- **Typ**: Website
+- **Zugriff**: 2026-04-23

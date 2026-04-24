@@ -1,7 +1,7 @@
 ---
 id: taz-klima-aktuell
 entity_type: publication
-name: Nick Reimer (taz) — "Folgen des Klimawandels: Vierfache Gefahr"
+name: 'Nick Reimer (taz) — Folgen des Klimawandels: Vierfache Gefahr'
 title: "Folgen des Klimawandels: Vierfache Gefahr"
 authors:
   - "Nick Reimer"
