@@ -25,7 +25,7 @@ NoCoDB-kompatibel), Feldwerte und Fließtext sind **deutsch**.
 | Feld            | Typ        | Pflicht | Beschreibung                                       |
 |-----------------|------------|---------|----------------------------------------------------|
 | `id`            | string     | ja      | Slug, eindeutig, kebab-case (z. B. `pik-potsdam`)  |
-| `entity_type`   | enum       | ja      | `stakeholder` \| `funding_program` \| `influencer` \| `partner_org` \| `application` |
+| `entity_type`   | enum       | ja      | `stakeholder` \| `funding_program` \| `influencer` \| `partner_org` \| `application` \| `publication` \| `conference` |
 | `name`          | string     | ja      | Offizieller Name                                   |
 | `last_verified` | date       | ja      | ISO 8601 (YYYY-MM-DD)                              |
 | `sources`       | list       | ja      | Liste aus `{url, title, accessed}`                 |
@@ -91,6 +91,8 @@ NoCoDB-kompatibel), Feldwerte und Fließtext sind **deutsch**.
 | `platforms`              | list   | nein    | Vollständige Plattform-Liste, wo vorhanden          |
 | `contact_found`          | string | nein    | Was wir an Kontakt haben: Agent, Pressestelle, nichts |
 | `contact_public`         | url    | nein    | Öffentliche Anfrage-URL                             |
+| `media_outlet`           | string | nein    | Primäres Medium (für Journalist:innen: z. B. `ZEIT`, `klimareporter.de`, `taz`) |
+| `linked_publications`    | list   | nein    | IDs von `publication`-Dokumenten (verfolgte Artikel/Papers dieser Person) |
 
 Follower-Zahlen veralten schnell. `primary_platform_reach_verified_at` ist
 Pflicht, sobald eine Zahl eingetragen wird. Bei > 90 Tagen gilt die Zahl als
@@ -107,6 +109,54 @@ Zusatzfeldern:
 | `collaboration_type`   | list   | ja      | z. B. `["Co-Antrag", "Fachbeirat", "Dissemination"]`|
 | `past_joint_projects`  | list   | nein    | Nur mit Quelle                                      |
 | `contact_established`  | boolean| ja      | Ob bereits Kontakt besteht                          |
+
+## Publication (`entity_type: publication`)
+
+Sammelt wissenschaftliche Studien, Berichte, Policy-Dokumente und
+Journalismus-Artikel in einer Tabelle. Unterscheidung via `publication_type`.
+
+| Feld                    | Typ     | Pflicht | Beschreibung                                        |
+|-------------------------|---------|---------|-----------------------------------------------------|
+| `title`                 | string  | ja      | Voller Titel                                        |
+| `authors`               | list    | ja      | Autor:innen als Freitext-Namen                      |
+| `linked_authors`        | list    | nein    | IDs von Stakeholder/Influencer-Dokumenten (Cross-Link) |
+| `year`                  | number  | ja      | Erscheinungsjahr                                    |
+| `publication_date`      | date    | nein    | Genaues Datum falls bekannt (ISO)                   |
+| `journal_or_publisher`  | string  | ja      | Journal, Verlag, Organisation                       |
+| `publication_type`      | enum    | ja      | `peer_reviewed` \| `preprint` \| `ipcc_report` \| `ngo_report` \| `agency_report` \| `policy_document` \| `journalism` \| `book` \| `working_paper` |
+| `doi`                   | string  | nein    | DOI, falls vorhanden                                |
+| `open_access`           | boolean | nein    | Frei zugänglich?                                    |
+| `open_access_url`       | url     | nein    | Direktlink zu Volltext / Preprint                   |
+| `publisher_url`         | url     | ja      | Offizielle Landingseite (DOI-Resolver, Verlag, Organisation) |
+| `topics`                | list    | ja      | Klimathemen                                         |
+| `key_finding`           | string  | ja      | 1–3 Sätze Kernaussage, belegt aus Abstract/Executive Summary |
+| `relevance_to_us`       | string  | ja      | Warum für unsere Kampagnen/Anträge zitierbar        |
+| `access_status`         | enum    | ja      | `public` \| `paywall` \| `abstract_only` \| `login_blocked` |
+
+Bei Paywalled-Artikeln: `key_finding` stützt sich ausschließlich auf Abstract
+oder Pressemitteilung — keine Spekulation über Volltext-Inhalt.
+
+## Conference (`entity_type: conference`)
+
+| Feld                        | Typ     | Pflicht | Beschreibung                                     |
+|-----------------------------|---------|---------|--------------------------------------------------|
+| `year`                      | number  | ja      | Jahr der Ausgabe                                 |
+| `date_start`                | date    | ja      | Beginn (ISO 8601)                                |
+| `date_end`                  | date    | nein    | Ende                                             |
+| `location_city`             | string  | ja      | Ort                                              |
+| `location_country`          | string  | ja      | ISO alpha-2 oder `online`                        |
+| `format`                    | enum    | ja      | `in_person` \| `hybrid` \| `online`              |
+| `organizer`                 | string  | ja      | Veranstalter                                     |
+| `url`                       | url     | ja      | Konferenzseite                                   |
+| `registration_url`          | url     | nein    | Anmeldung                                        |
+| `cost_attendance_eur`       | number  | nein    | Regulärer Teilnahmepreis                         |
+| `cost_attendance_notes`     | string  | nein    | Ermäßigungen (NGO, Studierende, Early Bird)      |
+| `call_for_papers_url`       | url     | nein    | CfP-Seite                                        |
+| `call_for_papers_deadline`  | date    | nein    | CfP-Frist                                        |
+| `topics`                    | list    | ja      | Themen                                           |
+| `international`             | boolean | ja      | International (>2 Länder Teilnehmende) oder nur DACH |
+| `audience`                  | list    | nein    | Zielpublikum (Forschung, NGO, Politik, Wirtschaft, Medien) |
+| `access_status`             | enum    | ja      | `public` \| `registration_required` \| `invite_only` |
 
 ## Application (`entity_type: application`)
 
