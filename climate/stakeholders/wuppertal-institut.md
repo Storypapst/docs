@@ -33,6 +33,12 @@ tags:
   - nachhaltigkeit
   - energiewende
   - transformation
+research_log: >
+  TBD: weitere Mitglieder der Geschäftsführung/Vorstand; Liste laufender
+  EU-Projekte und Konsortialerfahrung; Forschungsgruppenleitungen mit
+  Quellverweis. WebFetch auf wupperinst.org-Startseite lieferte 403 —
+  Fallback auf Unterseiten (Fischedick-Profil, Presse, Kontakt,
+  Impressum), Daten aus WebSearch-Snippets.
 last_verified: 2026-04-23
 sources:
   - url: https://wupperinst.org/en/c/wi/c/s/cd/5/

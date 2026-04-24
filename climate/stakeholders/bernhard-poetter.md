@@ -52,6 +52,12 @@ tags:
   - taz
 linked_publications:
   - taz-klima-aktuell
+research_log: >
+  TBD: direkte E-Mail Bernhard Pötter, Social-Media-Profile (Mastodon,
+  LinkedIn, BlueSky) und primary_platform_reach. Kontakt nur über
+  Redaktion Climate.Table / Table.Briefings öffentlich. Zuordnung zu
+  taz-klima-aktuell vorläufig — ein table-media-climate-aktuell-Eintrag
+  wäre passender, aber bislang nicht angelegt.
 last_verified: 2026-04-23
 sources:
   - url: https://table.media/ueber-uns/bernhard-poetter

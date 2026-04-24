@@ -54,6 +54,12 @@ tags:
   - ozeane
   - paläoklima
   - medienprofi
+research_log: >
+  TBD: direkte öffentliche Anfrage-E-Mail/Management-Kontakt (contact_public);
+  aktuelle Follower-Zahlen auf Mastodon/YouTube/Blogs
+  (primary_platform_reach). Reichweite bleibt TBD statt geschätzt.
+  Fallback: PIK-Mitarbeiterseite, Wikipedia, persönliche Website,
+  Uni-Potsdam-Porträt.
 last_verified: 2026-04-23
 sources:
   - url: https://www.pik-potsdam.de/members/stefan

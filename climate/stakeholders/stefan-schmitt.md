@@ -51,6 +51,12 @@ tags:
   - zeit
   - podcast
 linked_publications: []
+research_log: >
+  TBD: direkte E-Mail Stefan Schmitt; aktuelle Social-Profile
+  (Mastodon, BlueSky, LinkedIn) und Reichweite (X-Profil @cerlin nicht
+  mehr aktiv); Podcast-Hörer:innen-Zahlen. linked_publications leer,
+  kein ZEIT-Wissen-Publication-Eintrag angelegt. Fallback:
+  Herder/Amazon, Spotify, Tagesspiegel, dtv, TU-Dortmund-Vortragsseite.
 last_verified: 2026-04-23
 sources:
   - url: https://www.amazon.de/Auch-das-noch-freundliche-ZEIT-Krisenpodcast/dp/3451397943

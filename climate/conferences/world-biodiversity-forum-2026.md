@@ -34,6 +34,13 @@ tags:
   - transformation
   - davos
   - schweiz
+research_log: >
+  cost_attendance_eur TBD — gestaffelte Registration-Fees (Early Bird,
+  Student, Regular, Industry) nur via Registrierungsportal in CHF
+  zugänglich; EUR-Beträge nicht frei extrahierbar. Abstract-Fee (50 EUR)
+  und Stornogebühr (100 EUR) belegt. Abstract-Submission bereits
+  geschlossen (18.11.2025) — für 2026 kein Paper-Slot mehr, nur
+  Teilnahme/Side Event. Detailprogramm noch nicht publiziert.
 last_verified: 2026-04-23
 sources:
   - url: https://worldbiodiversityforum.org/

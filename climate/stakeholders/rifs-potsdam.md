@@ -33,6 +33,13 @@ tags:
   - helmholtz
   - nachhaltigkeit
   - governance
+research_log: >
+  TBD: direkte Pressestellen-E-Mail und zentrale Kontakt-Telefonnummer;
+  aktuelle Struktur der Forschungsgruppen und Konsortialprojekte
+  2025/2026; Amtszeiten und Verantwortlichkeiten von Fuchs und Lawrence
+  (ggf. rotierende Geschäftsführung). Website rifs-potsdam.de per
+  WebFetch nicht prüfbar — Fallback auf Directors-Seite,
+  About-Us-Unterseite, Wikipedia (IASS) und GFZ-Seite.
 last_verified: 2026-04-23
 sources:
   - url: https://www.rifs-potsdam.de/en/institute/structure-bodies/institute-directors

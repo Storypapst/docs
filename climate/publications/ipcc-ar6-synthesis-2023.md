@@ -33,6 +33,28 @@ relevance_to_us: >
   Kampagne, die sich auf den Stand der Wissenschaft beruft, ist der SYR die
   kanonische Referenz. Headline Statements sind direkt zitierbar.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (IPCC-Publikation, CC-BY-basierte Open-Access-Policy; PDF frei via ipcc.ch)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "Tagesschau (ARD), 20.03.2023"
+    - "The Guardian, 20.03.2023"
+    - "Deutschlandfunk, 20.03.2023"
+    - "Der Spiegel, 20.03.2023"
+    - "Süddeutsche Zeitung, 20.03.2023"
+    - "New York Times, 20.03.2023"
+  social_resonance: "Weltweite Spitzenmeldung am 20.03.2023; von allen Leitmedien und Klimawissenschafts-Community parallel gecovert. Als letzter Bericht des AR6-Zyklus Referenz für fast jede Klima-Policy-Debatte seitdem."
+reception_notes: >
+  Breit anerkannt als kanonische wissenschaftliche Referenz; keine
+  ernsthafte wissenschaftliche Gegenrede. Politische Rezeption:
+  UN-Generalsekretär Guterres sprach vom "Survival Guide for
+  Humanity", EU-Kommission und Bundesregierung zitierten den SYR in
+  Regierungserklärungen. Kritik aus Klima-NGO-Seite bemängelt
+  vorsichtige Formulierungen bei Fossil-Phase-out (Consensus-Design des
+  Approval-Prozesses). Kein wissenschaftlicher Konter-Report.
 why_relevant: >
   Kanonischer Referenzbericht für Klimafakten. Ohne ihn keine EU-/BMBF-Anträge
   mit wissenschaftlicher Grundlage.

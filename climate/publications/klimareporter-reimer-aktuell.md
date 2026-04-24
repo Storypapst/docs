@@ -34,6 +34,21 @@ relevance_to_us: >
   Klimajournalisten-Stimmen. Der Artikel eignet sich als Referenz für
   kommunikationsorientierte Antragspassagen zu regionalen Klimafolgen.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (klimareporter.de ist frei lesbar, genossenschaftlich finanziert; automatisierter Fetch liefert 403, manueller Browser-Aufruf funktioniert)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo: []
+  social_resonance: "Keine Daten — klimareporter.de veröffentlicht keine Zugriffszahlen öffentlich; Reimer ist in Klima-Community breit anerkannt (Deutscher Umweltmedienpreis 2008, Solarpreis 2009, Otto-Brenner-Preis 2012, Salus-Medienpreis 2021)."
+reception_notes: TBD
+research_log: >
+  publication_date TBD — klimareporter.de lieferte bei automatisiertem
+  Fetch 403, Artikelseite ist aber öffentlich indexiert. Für exakte
+  Zitation im Antrag direkt im Browser nachlesen. Impact-Indikatoren
+  für einzelne Artikel in Fachjournalismus-Kontext nicht gängig;
+  citations: TBD mit Begründung. press_echo leer, da Artikel selbst
+  nicht breit gecovert.
 why_relevant: >
   Proof-of-concept Journalismus-Eintrag; Autor als Stakeholder parallel
   dokumentiert (`nick-reimer`).

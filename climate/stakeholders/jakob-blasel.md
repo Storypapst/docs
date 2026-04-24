@@ -45,6 +45,11 @@ tags:
   - fridays-for-future
   - gruene-jugend
   - gen-z
+research_log: >
+  TBD: Social-Media-Kennzahlen (Instagram/X/TikTok) fehlen komplett;
+  aktueller Status nach Ende der Amtszeit Grüne Jugend (Oktober 2025);
+  juristische Laufbahn/Abschluss 2026. Primär über Wikipedia, persönliche
+  Website, Tagesspiegel und Innocracy-Teamprofil rekonstruiert.
 last_verified: 2026-04-23
 sources:
   - url: https://en.wikipedia.org/wiki/Jakob_Blasel

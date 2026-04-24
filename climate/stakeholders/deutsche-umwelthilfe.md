@@ -36,6 +36,13 @@ tags:
   - klagefaehig
   - luftreinhaltung
   - verkehrswende
+research_log: >
+  TBD: laufende Klimaschutz-Klagen 2026 und Fachabteilungen mit
+  Ansprechperson; Drittmittel-/Projektförderstruktur (Stiftungen,
+  öffentliche Projektmittel); Präzisierung Partner-Rollen in
+  Horizon-Europe-/LIFE-Kontexten. Kernkontakte (Resch, Müller-Kraenner,
+  Metz) und Büro-Adressen aus DUH-Team-Seite und CV-PDF belegt; Wikipedia
+  und DUH-Pressemitteilungen als Sekundärquellen.
 last_verified: 2026-04-23
 sources:
   - url: https://www.duh.de/ueberuns/

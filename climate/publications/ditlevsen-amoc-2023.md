@@ -34,6 +34,29 @@ relevance_to_us: >
   selbst ist Teil der wissenschaftlichen Debatte und muss reflektiert dargestellt
   werden.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (Nature Communications Open Access unter CC-BY 4.0)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "The Guardian, 25.07.2023"
+    - "Tagesschau (ARD), 25.07.2023"
+    - "Der Spiegel, 25.07.2023"
+    - "BBC News, 25.07.2023"
+    - "Süddeutsche Zeitung, 26.07.2023"
+    - "New York Times, 26.07.2023"
+  social_resonance: "Eine der meistgeteilten Klimastudien 2023; in sozialen Medien breit diskutiert, mit AMOC/Golfstrom als Trending-Topic. Science Media Centre publizierte Experten-Reaktionen parallel."
+reception_notes: >
+  Wissenschaftlich deutlich kontrovers: Rahmstorf (RealClimate),
+  Niklas Boers, NOAA-Forscher:innen und Science Media Centre
+  kritisierten die nur eine genutzte SST-Zeitreihe und die Annahme
+  eines einfachen Fold-Bifurkationsmodells. Folgearbeiten
+  (van Westen et al. 2024, Science Advances; Rahmstorf 2024,
+  Oceanography — siehe rahmstorf-amoc-slowdown) bestätigen das
+  AMOC-Risiko, präzisieren Zeitfenster jedoch anders. Studie bleibt
+  trotz Kritik meistzitierter Referenzpunkt zum AMOC-Kollaps-Risiko.
 why_relevant: >
   Hohe Zitierwirkung, breite Medienrezeption. Muss für AMOC-Themen zitierbar
   sein.

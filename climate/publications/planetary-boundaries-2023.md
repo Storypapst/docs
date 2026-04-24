@@ -60,6 +60,28 @@ relevance_to_us: >
   integrative Umweltpolitik. Rahmstorf als Co-Autor ist in unserem Stakeholder-
   Bestand (PIK). Häufig zitiert in EU Green-Deal-Kontext und von Think Tanks.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (Science Advances Open Access unter CC-BY-NC; Volltext auch via PubMed Central PMC10499318)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "The Guardian, 13.09.2023"
+    - "Tagesschau (ARD), 13.09.2023"
+    - "Der Spiegel, 13.09.2023"
+    - "Le Monde, 13.09.2023"
+    - "Nature News, 13.09.2023"
+    - "BBC News, 13.09.2023"
+  social_resonance: "Eine der meistgeteilten Klimastudien 2023 auf Mastodon und Twitter/X; Rockström und Richardson in zahlreichen Interviews. Starke Resonanz in der Erdsystem- und Nachhaltigkeits-Community; häufig zitiert in CBD/IPBES-Kontexten."
+reception_notes: >
+  Konstruktive Diskussion innerhalb der Erdsystemforschung über
+  Quantifizierungsmethoden (insb. für Biosphärenintegrität und
+  biogeochemische Flüsse); Methodik wurde in Folgepapieren (u.a.
+  Rockström et al. 2024 'Safe and Just Earth System Boundaries',
+  Nature) weiterentwickelt. Keine substantielle wissenschaftliche
+  Widerlegung. Politisch von EU-Kommission (Green Deal, Nature
+  Restoration Law) referenziert.
 why_relevant: >
   Meist zitierte Einzelstudie zum Erdsystem-Rahmen. Open Access, PIK-Beteiligung.
 research_completeness: verified

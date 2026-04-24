@@ -49,6 +49,12 @@ tags:
   - kooperation
   - kommunen
   - regionen
+research_log: >
+  funding_min_eur, funding_max_eur, deadline, guidelines_url,
+  pdf_archive_path TBD. Kofinanzierung (20 % Eigenanteil, 80 % EFRE)
+  belegt. Fünfter regulärer Call for Projects 2026 nicht eindeutig
+  datiert aus WebSearch — möglicherweise derzeit keine offene
+  Einreichphase. Programme-Manual-PDFs separat herunterzuladen.
 last_verified: 2026-04-23
 sources:
   - url: https://www.interregeurope.eu/call-for-projects

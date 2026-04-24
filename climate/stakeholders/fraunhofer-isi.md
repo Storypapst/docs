@@ -33,6 +33,12 @@ tags:
   - fraunhofer
   - energie
   - innovation
+research_log: >
+  TBD: Pressestellen-E-Mail/-Telefonnummer direkt von isi.fraunhofer.de;
+  Auflistung laufender Horizon-Europe-Koordinationen. Website per WebFetch
+  nicht abrufbar (403) — Informationen aus WebSearch-Snippets, Wikipedia
+  und zugänglichen Personenprofilen. Jahresberichte (2019/2021) als
+  Fallback für Themen/Standort-Details.
 last_verified: 2026-04-23
 sources:
   - url: https://www.isi.fraunhofer.de/en/profil/leitung/weissenberger-eibl.html

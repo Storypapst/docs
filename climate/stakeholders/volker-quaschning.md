@@ -56,6 +56,12 @@ tags:
   - scientists-for-future
   - youtube
   - medienprofi
+research_log: >
+  TBD: verifizierte Abonnenten-/Hörer-/Follower-Zahlen auf YouTube,
+  Podcast, Mastodon, LinkedIn — öffentliche Metadaten bisher nicht
+  abgegriffen; Management/Agentur-Kontakt. Reichweite konservativ als
+  TBD geführt (Eigenangabe >1 Mio. Views/Jahr nicht primär verifiziert).
+  Fallback: Wikipedia, eigene Vita-Seite, YouTube-Kanal, LinkedIn.
 last_verified: 2026-04-23
 sources:
   - url: https://en.wikipedia.org/wiki/Volker_Quaschning

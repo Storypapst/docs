@@ -53,6 +53,13 @@ tags:
   - fona
   - forschung
   - nachhaltigkeit
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct, deadline
+  je Bekanntmachung unterschiedlich — FONA ist Rahmenstrategie, kein
+  Einzelcall. Rechtsverbindlich sind die Bundesanzeiger-Fassungen der
+  Richtlinien, nicht fona.de. pdf_archive_path TBD. Direkter
+  Drittmittel-Ansprechpartner nicht öffentlich — PtJ-Kontaktformular
+  bleibt Haupteinstieg.
 last_verified: 2026-04-23
 sources:
   - url: https://www.fona.de/de/

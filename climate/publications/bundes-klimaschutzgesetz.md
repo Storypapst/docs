@@ -33,6 +33,27 @@ relevance_to_us: >
   Kontext referenziert das KSG. Die Novelle-Kontroverse ist eigener Hebel für
   Advocacy-Narrative.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (Bundesrecht, frei über gesetze-im-internet.de und Bundesgesetzblatt)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo:
+    - "Tagesschau (ARD), 26.04.2024 (Bundestagsbeschluss)"
+    - "Süddeutsche Zeitung, 26.04.2024"
+    - "Die Zeit, 26.04.2024"
+    - "Deutsche Umwelthilfe Pressemitteilung, 26.04.2024"
+    - "taz, 27.04.2024"
+    - "Verfassungsblog, 2024"
+  social_resonance: "Breite zivilgesellschaftliche Empörung über Abschaffung der Sektorziele — DUH kündigte Klage an, Fridays for Future und Germanwatch kritisierten öffentlich. In sozialen Medien stark diskutiert."
+reception_notes: >
+  Politisch hoch umstritten: Abschaffung sektorscharfer jährlicher
+  Sofortprogramme wurde von Klima-NGOs (DUH, Germanwatch,
+  BUND, Klima-Allianz) und Teilen der Wissenschaft (z.B.
+  Sachverständigenrat für Umweltfragen) scharf kritisiert. DUH reichte
+  2024 Klage vor dem Bundesverfassungsgericht ein. Verfassungsblog
+  und mehrere umweltrechtliche Kommentare bezweifeln
+  Verfassungskonformität im Lichte des BVerfG-Klimabeschlusses 2021.
 why_relevant: >
   Rahmengesetz für alle deutsche Klimapolitik. Unverzichtbar.
 research_completeness: verified

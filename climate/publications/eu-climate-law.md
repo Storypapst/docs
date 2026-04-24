@@ -35,6 +35,26 @@ relevance_to_us: >
   Klima-Bezug (Horizon Europe, LIFE, Innovation Fund, Just Transition Fund).
   Referenz in allen Anträgen auf EU-Ebene.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (EU-Recht, frei über EUR-Lex in allen 24 Amtssprachen)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo:
+    - "EU-Kommission Pressemitteilung, 30.06.2021"
+    - "Politico Europe, 30.06.2021"
+    - "The Guardian, 30.06.2021"
+    - "FAZ, 01.07.2021"
+    - "Le Monde, 30.06.2021"
+    - "Financial Times, 30.06.2021"
+  social_resonance: "Breit in EU-Policy-Debatten rezipiert; Klimaneutralitätsziel 2050 als rechtlich verbindlicher Rahmen fand in allen Mitgliedstaaten Medienresonanz. Amendment 2026/667 (2040-Ziel −90 %) hat im März 2026 erneut breite Medienwelle ausgelöst."
+reception_notes: >
+  Von Industrieverbänden (BDI, BusinessEurope) teilweise als zu
+  ambitioniert kritisiert, von Klima-NGOs (CAN Europe, ECF-Netzwerk,
+  Germanwatch) als Mindeststandard gelobt, aber mit Forderung nach
+  schärferen Zwischenzielen. 2026-Amendment: politische Kontroverse um
+  Flexibilitäten (internationale Credits); Klima-NGO-Allianz forderte
+  strengere Umsetzung.
 why_relevant: >
   Rechtlicher Rahmen für EU-Klimapolitik — Pflichtreferenz in EU-Anträgen.
 research_completeness: verified

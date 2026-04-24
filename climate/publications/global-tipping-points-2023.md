@@ -45,6 +45,28 @@ relevance_to_us: >
   Transformationsnarrative hoch relevant ist. Lenton leitet das Global Systems
   Institute der University of Exeter.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (Report unter CC-BY auf report-2023.global-tipping-points.org; Zenodo-Archiv vorhanden)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "The Guardian, 06.12.2023"
+    - "Le Monde, 06.12.2023"
+    - "Der Spiegel, 06.12.2023"
+    - "BBC News, 06.12.2023"
+    - "Reuters, 06.12.2023"
+    - "Tagesschau (ARD), 06.12.2023"
+  social_resonance: "Auf COP28 Dubai als großes Pressebriefing vorgestellt; starke Resonanz in Klimawissenschafts-Community und bei Klimaaktivist:innen. Lenton in mehreren Podcasts und TV-Interviews."
+reception_notes: >
+  Wissenschaftlich breit rezipiert; methodische Diskussion um
+  Unsicherheitsbereiche bei Kipppunkten-Schwellen und Zeitskalen läuft
+  weiter. Positive-Tipping-Points-Sektion wurde in
+  Transformationsforschung und von EU-Kommission aufgegriffen
+  (Innovationspolitik, Energiewende-Narrative). Kein Konter-Report;
+  Folgearbeiten mehrerer Autor:innen (Armstrong McKay et al., Science
+  2022) bilden konsistenten Evidenzstrang.
 why_relevant: >
   Wissenschaftlich breit getragene Tipping-Points-Synthese, Grundlage für
   viele EU-/Stiftungs-Narrative um "Earth System Risk".

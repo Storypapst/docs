@@ -33,6 +33,13 @@ tags:
   - energiewende
   - klimapolitik
   - stiftung-mercator
+research_log: >
+  TBD: konkrete Pressesprecher:innen und Pressestellen-E-Mail; dauerhafte
+  Direktions-Nachfolge für Deutschland (Steigenberger interim); Liste
+  laufender Projekte und Konsortialerfahrung. WebFetch auf
+  agora-energiewende.de lieferte 403 — Fallback auf Wikipedia, energate
+  und Aktuelles-Seiten mit Pressemitteilungen. Agora ist primär
+  Auftraggeber eigener Studien, seltener klassischer EU-Call-Partner.
 last_verified: 2026-04-23
 sources:
   - url: https://www.agora-energiewende.de/ueber-uns/agora-energiewende/

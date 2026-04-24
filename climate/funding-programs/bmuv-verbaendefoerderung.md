@@ -54,6 +54,13 @@ tags:
   - ngo
   - naturschutz
   - umweltbildung
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct, deadline
+  pro Projekt/Jahrgang unterschiedlich. Merkblatt liegt noch auf
+  bmuv.de-Domain — bei BMUKN-Umzug ggf. Link-Update nötig.
+  pdf_archive_path TBD. Genaue Antragsfrist für Start 2027 ab Mai 2026
+  auf Programmseite verifizieren. Kernvolumen (EUR 4,45 Mio./a) aus
+  Merkblatt belegt.
 last_verified: 2026-04-23
 sources:
   - url: https://www.bundesumweltministerium.de/programm/verbaendefoerderung

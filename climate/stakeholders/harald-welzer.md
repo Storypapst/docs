@@ -44,6 +44,11 @@ tags:
   - autor
   - transformationsdesign
   - futurzwei
+research_log: >
+  TBD: verifizierte Social-Media-Primärreichweite; aktueller Stand der
+  Hochschul-Tätigkeit (Berufung/Emeritierung); FUTURZWEI-Programmfokus
+  2026. Primär­reichweite bleibt TBD statt geschätzt. Fallback: Wikipedia,
+  Flensburg-Personenseite, Fischer-Verlag, Perlentaucher.
 last_verified: 2026-04-23
 sources:
   - url: https://en.wikipedia.org/wiki/Harald_Welzer

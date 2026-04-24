@@ -33,6 +33,12 @@ tags:
   - netzwerk
   - klimapolitik
   - advocacy
+research_log: >
+  TBD: aktuelle Sprecher:innen des Sprecher:innenrats (bis zu zehn
+  Vertreter:innen aus Mitgliedsorganisationen); genaue postalische
+  Geschäftsstellen-Adresse (Homepage per WebFetch nicht prüfbar);
+  laufende Projekte/Kampagnen 2026. Kernkontakte (Langkamp,
+  Schwanhäußer) aus klima-allianz.de-Geschäftsstellen-Seite belegt.
 last_verified: 2026-04-23
 sources:
   - url: https://www.klima-allianz.de/ueber-uns/geschaeftsstelle

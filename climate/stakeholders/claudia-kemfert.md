@@ -51,6 +51,12 @@ tags:
   - energiewende
   - podcast
   - medienprofi
+research_log: >
+  TBD: SRU-Mitgliedschaft aus Primärquelle gegenprüfen; konkrete
+  Podcast-Hörer:innen-Zahlen (MDR gibt sie nicht öffentlich bekannt),
+  daher primary_platform_reach: TBD. Buch "Kurzschluss" (2026) nur in
+  Sekundärquelle erwähnt — Verlag-Primärbeleg für Titel/Datum fehlt.
+  Management-/Agenturkontakt für kommerzielle Formate nicht öffentlich.
 last_verified: 2026-04-23
 sources:
   - url: https://www.diw.de/de/diw_01.c.10839.de/personen/kemfert__claudia.html

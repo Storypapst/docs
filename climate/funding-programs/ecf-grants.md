@@ -52,6 +52,12 @@ tags:
   - philanthropie
   - advocacy
   - re-granting
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct, guidelines_url,
+  pdf_archive_path TBD. ECF akzeptiert strukturell keine unaufgeforderten
+  Anträge und publiziert keine Call-Termine — Zugang nur über kuratiertes
+  Partnernetzwerk (Agora, CAN Europe, E3G etc.). Fallback: Grantmaking-/
+  About-Seiten, Funding-Partners-Seite und Wikipedia.
 last_verified: 2026-04-23
 sources:
   - url: https://europeanclimate.org/our-grantmaking/

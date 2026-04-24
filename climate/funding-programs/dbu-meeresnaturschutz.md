@@ -53,6 +53,13 @@ tags:
   - meeresnaturschutz
   - offshore
   - biodiversitaet
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct TBD —
+  Einzelvolumen nicht in Pressemitteilungen ausgewiesen. application_url
+  und guidelines_url TBD, da eigene Meeresnaturschutzfonds-Landingseite
+  noch nicht gut verlinkt. Fallback: DBU-Stipendienseite und
+  DBU-Pressemeldungen. Direkter Einreichturnus / ggf. separate Calls
+  noch offen.
 last_verified: 2026-04-23
 sources:
   - url: https://www.dbu.de/en/promotion/doctoral-scholarships/marine-nature-conservation/

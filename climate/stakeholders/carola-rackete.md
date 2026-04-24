@@ -41,6 +41,13 @@ tags:
   - klimagerechtigkeit
   - menschenrechte
   - seenotrettung
+research_log: >
+  TBD: aktueller Status/Tätigkeit nach Mandatsrückgabe 2025; öffentlicher
+  Anfrage-/Presse-Kontakt (contact_public); Social-Media-Präsenz und
+  -Reichweite. Keine etablierte persönliche Presseadresse öffentlich
+  auffindbar — historische Kontakte (Sea-Watch, Die-Linke-Fraktion)
+  nach Mandatsende nicht mehr gültig. Fallback auf taz/ZDFheute für
+  biografische Eckdaten.
 last_verified: 2026-04-23
 sources:
   - url: https://dielinke-europa.eu/2024/carola-rackete/

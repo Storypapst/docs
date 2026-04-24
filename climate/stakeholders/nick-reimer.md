@@ -50,6 +50,12 @@ tags:
   - buchautor
 linked_publications:
   - klimareporter-reimer-aktuell
+research_log: >
+  TBD: aktuelle Social-Media-Profile (Mastodon, LinkedIn) und Reichweite;
+  direkte Redaktions-E-Mail (nur Impressum öffentlich). Verknüpfung zu
+  klimareporter-reimer-aktuell (Platzhalter-ID aus Publications-Sub-
+  Agent). Fallback: klimareporter.de-About, Kiwi-Verlag, taz- und
+  Freitag-Autorenseiten, Perlentaucher.
 last_verified: 2026-04-23
 sources:
   - url: https://klimareporter.de/ueber-klimareporter

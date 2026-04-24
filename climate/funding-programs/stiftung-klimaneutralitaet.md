@@ -38,6 +38,16 @@ tags:
   - think-tank
   - stub
   - kein-foerderprogramm
+research_log: >
+  Bewusst als stub geführt: kein öffentliches Förderprogramm identifiziert.
+  Die Stiftung Klimaneutralität ist Think Tank, kein Re-Granting-Vehikel;
+  Stiftung KlimaWirtschaft parallel geprüft — ebenfalls kein offenes Call-
+  Verfahren. german_eligible daher false. target_group, funding_min_eur,
+  funding_max_eur, co_funding_required_pct, partner_requirements, deadline,
+  application_url, guidelines_url, announcement_url, announcement_synopsis,
+  pdf_archive_path TBD und nicht anwendbar. Empfehlung Folgerecherche:
+  Allianz Umweltstiftung, Michael-Otto-Stiftung, Umweltstiftung Greenpeace,
+  Schöpflin-Stiftung als echte Re-Granting-Stiftungen.
 last_verified: 2026-04-23
 sources:
   - url: https://www.stiftung-klima.de/

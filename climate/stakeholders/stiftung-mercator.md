@@ -26,6 +26,13 @@ tags:
   - stiftung
   - foerderer
   - klimapolitik
+research_log: >
+  TBD: aktuelle Geschäftsführung/Vorstand mit Quellenlink;
+  affiliation_primary; konkrete aktuelle Calls/Ausschreibungsformate
+  (separates Dokument in funding-programs/); durchschnittliche
+  Fördersummen pro Projekt (aus Jahresbericht); Ansprechperson Cluster
+  Klima. Fallback: Strategie-Unterseite, Pressemitteilungen und Terra
+  Viva Grants.
 last_verified: 2026-04-23
 sources:
   - url: https://www.stiftung-mercator.de/en/what-we-work-on/stiftungsstrategie/

@@ -58,6 +58,12 @@ tags:
   - handelsblatt
   - frankreich
 linked_publications: []
+research_log: >
+  TBD: Klima-Fit-Präzisierung (Fokus primär Energiewende/Industrie, nicht
+  Klimawissenschaft i.e.S.); direkte E-Mail und LinkedIn-Followerzahl;
+  konkrete Preis-Jahrgänge des Deutsch-Französischen Journalistenpreises.
+  Ggf. Ersetzung durch reine Klimapolitik-Journalistin (Verena Kern,
+  Andreas Sator) erwägen. linked_publications leer.
 last_verified: 2026-04-23
 sources:
   - url: https://karinfinkenzeller.de/

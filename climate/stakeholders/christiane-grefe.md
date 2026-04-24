@@ -45,6 +45,13 @@ tags:
   - nachhaltigkeit
   - baum-preis
 linked_publications: []
+research_log: >
+  TBD: direkte E-Mail Christiane Grefe, Social-Media-Profile und
+  primary_platform_reach. Grefe tritt öffentlich primär über Print-Medien
+  und Bücher auf — keine belastbaren Social-Accounts auffindbar.
+  linked_publications noch leer, da kein ZEIT-Artikel-Publication-Eintrag
+  angelegt. Fallback-Quellen: Green-Talents, B.A.U.M., Kunstmann-Verlag,
+  Körber-Stiftung.
 last_verified: 2026-04-23
 sources:
   - url: https://www.greentalents.de/christiane-grefe.php

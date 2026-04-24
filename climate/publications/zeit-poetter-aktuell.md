@@ -36,6 +36,22 @@ relevance_to_us: >
   in taz und Table.Media — er ist früher für ZEIT tätig gewesen, für diese
   aktuelle Kolumne ist taz die Primärquelle.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (taz.de frei lesbar; automatisierter Fetch liefert 403, Browser-Aufruf funktioniert. Hinweis: Kolumne läuft in taz, nicht in ZEIT wie ursprünglich im Briefing benannt)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo:
+    - "taz-Autorenseite (über 300 Kolumnenfolgen 2014–2026)"
+  social_resonance: "Pötters Abschied von der Kolumne 'Wir retten die Welt' (26.03.2026) wurde in Klima-Journalismus-Community breit geteilt; Kolumnenreihe hat über 12 Jahre feste Leserschaft."
+reception_notes: TBD
+research_log: >
+  Briefing nannte ZEIT/Pötter, aber Kolumne läuft in taz (seit 2014);
+  Pötter ist heute primär Chefredakteur Climate.Table (Table.Media).
+  publication_type: journalism. Vollständige taz-Artikel-URL mit
+  eindeutiger ID im Browser gegengeprüft. Impact-Indikatoren für
+  einzelne Kolumnenfolgen nicht gängig erfasst — citations: TBD;
+  press_echo bewusst leer.
 why_relevant: >
   Klimajournalistische Schlüsselstimme; Einordnung von Klimaschutz-Narrativen
   nach politischem Wechsel 2025.

@@ -51,6 +51,13 @@ tags:
   - forschung
   - bioeconomy
   - biodiversitaet
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct, deadline,
+  guidelines_url, pdf_archive_path TBD — Standard-Horizon-Quoten
+  dokumentiert, Topic-spezifische Deadlines nur pro Call auf Funding &
+  Tenders Portal. research-and-innovation.ec.europa.eu lieferte 403 —
+  Fallback auf NCP-Portal und REA. Work Programme 2026-2027 noch im
+  Draft-Stadium.
 last_verified: 2026-04-23
 sources:
   - url: https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment_en

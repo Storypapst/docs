@@ -39,6 +39,26 @@ relevance_to_us: >
   Ausgangspunkt für AR6 SYR und viele nationale Klimaberichte. Muss in
   wissenschaftlich ambitionierten Anträgen zitierbar sein.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (IPCC-Publikation; PDF frei via ipcc.ch; Cambridge University Press-Druckausgabe kostenpflichtig, aber nicht nötig)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "The Guardian, 09.08.2021 ('Code red for humanity')"
+    - "Tagesschau (ARD), 09.08.2021"
+    - "Le Monde, 09.08.2021"
+    - "BBC News, 09.08.2021"
+    - "Nature News, 09.08.2021"
+    - "New York Times, 09.08.2021"
+  social_resonance: "Der WGI-Bericht war 2021 global die meistzitierte Klimaveröffentlichung; UN-Generalsekretär Guterres bezeichnete ihn als 'Code red for humanity'. Seitdem Standard-Referenz in IPCC-AR6-Zyklus, EU Green Deal, Bundes-Klimaschutzgesetz-Urteil-Folgetexten."
+reception_notes: >
+  Wissenschaftlich breit akzeptiert; methodische Fortschritte
+  (verbesserte Klimasensitivitäts-Range, regionale Atlas-Daten) wurden
+  in der Fachcommunity positiv aufgenommen. Politische Rezeption:
+  Schlüsselreferenz für EU "Fit-for-55" und BVerfG-Klimabeschluss-
+  Nachfolgedebatten. Keine wissenschaftliche Gegenpublikation bekannt.
 why_relevant: >
   Kanonische Referenz für die physikalische Basis des Klimawandels. Ohne
   Bezug kein seriöser Klima-Förderantrag.

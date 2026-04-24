@@ -33,6 +33,12 @@ tags:
   - eu-policy
   - transatlantisch
   - ecornet
+research_log: >
+  TBD: aktuelle/r Direktor:in (Nachfolge Camilla Bausch ab 2024); konkrete
+  Pressestellen-E-Mail und direkte Projektkoordinator:innen für neue
+  Konsortien. WebFetch auf ecologic.eu lieferte 403 — Fallback auf
+  zugängliche Unterseiten (Personenprofile, Ankündigungen) und
+  Ecornet-Profil.
 last_verified: 2026-04-23
 sources:
   - url: https://www.ecologic.eu/493

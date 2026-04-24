@@ -49,6 +49,13 @@ tags:
   - umweltmedienpreis
 linked_publications:
   - zeit-poetter-aktuell
+research_log: >
+  TBD: direkte E-Mail Petra Pinzler; Social-Media-Profile (Mastodon,
+  LinkedIn, BlueSky) und Reichweite; konkrete Hörer:innen-Zahlen des
+  Krisenpodcasts. Linked-Publication zeit-poetter-aktuell laut Briefing
+  vermutlich Pinzler-zugeordnet — Zuordnung ggf. korrigieren.
+  Fallback: Droemer-Knaur, MPIfG, GPPi, Herder/Amazon,
+  Weltethos-Institut.
 last_verified: 2026-04-23
 sources:
   - url: https://www.droemer-knaur.de/autor/petra-pinzler-3002518

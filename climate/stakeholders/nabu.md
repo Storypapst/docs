@@ -39,6 +39,12 @@ tags:
   - naturschutz
   - biodiversitaet
   - birdlife
+research_log: >
+  TBD: konkretes Projektpartner-Referat (Drittmittel/EU-Förderung);
+  aktuelle Mitglieder-/Fördermitgliederzahl (Stand 2026); vollständiges
+  Präsidium/Vorstand mit Ressorts. Kernkontakte (Bundesgeschäftsstelle,
+  Pressestelle, thematische Sprecher:innen) aus nabu.de-Presseseite
+  belegt; Krüger-Wiederwahl aus Wikipedia.
 last_verified: 2026-04-23
 sources:
   - url: https://www.nabu.de/wir-ueber-uns/organisation/bundesgeschaeftsstelle/11795.html

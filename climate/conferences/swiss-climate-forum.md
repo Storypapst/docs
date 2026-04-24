@@ -35,6 +35,15 @@ tags:
   - klimarisiken
   - bafu
   - nccs
+research_log: >
+  Ursprüngliche Auftragsbezeichnung "Klima-Konferenz der Schweizer
+  Akademien" ist mehrdeutig — nächstliegendes offizielles CH-Format ist
+  Climate Forum Switzerland (BAFU/NCCS); ergänzend Climate CH2025
+  (ETH) und Climate Week Zurich 2026 notiert. registration_url,
+  cost_attendance_eur, call_for_papers_url, call_for_papers_deadline
+  TBD — BAFU-Seite weist keine Teilnahmegebühr aus; 2026-Datum noch
+  nicht öffentlich. Climate-Week-Zurich-Tickets in CHF, EUR nicht
+  direkt extrahiert.
 last_verified: 2026-04-23
 sources:
   - url: https://www.bafu.admin.ch/bafu/en/home/topics/climate/events/forum-klima-schweiz-2025.html

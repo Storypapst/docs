@@ -34,6 +34,25 @@ relevance_to_us: >
   Jährliche, peer-nahe Referenz für europäische Klimadaten. Zentrale Quelle für
   Anträge zu Klimaanpassung in Deutschland/EU. WMO-Signatur verleiht Autorität.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (Copernicus/ECMWF-Publikation, frei via climate.copernicus.eu; WMO-Publikation ebenfalls Open Access)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "Tagesschau (ARD), 15.04.2025"
+    - "The Guardian, 15.04.2025"
+    - "Der Spiegel, 15.04.2025"
+    - "Le Monde, 15.04.2025"
+    - "EU-Kommission Pressemeldung, 15.04.2025"
+  social_resonance: "Starke Resonanz in EU-Politik (Ref. durch EU-Klimakommissar), in DACH-Wissenschaftscommunity und von EEA und nationalen Wetterdiensten (DWD, ZAMG, MeteoSwiss) parallel zitiert. Twitter/Bluesky-Präsenz über Copernicus-Accounts."
+reception_notes: >
+  Standardreferenz für europäische Klimalage; keine wissenschaftliche
+  Kontroverse, da Beobachtungsdatenbericht. Rezeption primär in
+  Medien und Policy: EU-Kommission nutzte 2024er ESOTC als Grundlage
+  für Klimaanpassungsstrategie-Evaluationen. Wird in Nationalen
+  Klimaanpassungs-Berichten regelmäßig zitiert.
 why_relevant: >
   Wichtigste jährliche europäische Klimadatenquelle. Direkt zitierbar in
   EU-/BMBF-Anträgen zu Anpassung und Resilienz.

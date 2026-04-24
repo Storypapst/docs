@@ -55,6 +55,11 @@ tags:
   - fernsehen
   - mailab
   - medienprofi
+research_log: >
+  TBD: aktuelle Einzelmetriken (YouTube-Subs, TV-Quoten, Instagram);
+  persönliche Management-/Agenturkonditionen; Aktivitätsstatus maiLab-
+  Kanal im April 2026. Fallback: Wikipedia, ZDF-Presseportal-Biografie,
+  Grimme Online Award.
 last_verified: 2026-04-23
 sources:
   - url: https://en.wikipedia.org/wiki/Mai_Thi_Nguyen-Kim

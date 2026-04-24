@@ -30,6 +30,26 @@ relevance_to_us: >
   jede nationale Klimakampagne und BMUKN-bezogene Anträge. Im Verbund mit den
   UBA-Projektionen 2025/2026 die Referenz für die Klimaschutzgesetz-Debatte.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (UBA-Publikation, frei auf umweltbundesamt.de; Datenblatt Open Data)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo:
+    - "UBA Pressemitteilung, 15.01.2025"
+    - "Tagesschau (ARD), 15.01.2025"
+    - "FAZ, 15.01.2025"
+    - "Süddeutsche Zeitung, 15.01.2025"
+    - "Deutsche Umwelthilfe Reaktion, 15.01.2025"
+    - "Agora Energiewende Kommentar, 15.01.2025"
+  social_resonance: "Jährliche Veröffentlichung wird breit in deutschen Klimadebatten zitiert; Agora Energiewende, DUH, BUND und Germanwatch veröffentlichen regelmäßig Kommentare zur UBA-Bilanz."
+reception_notes: >
+  Amtliche Referenz ohne wissenschaftliche Kontroverse. Politische
+  Rezeption unterschiedlich: Bundesregierung interpretierte die
+  Unterschreitung der KSG-Jahresemissionsmenge als Erfolg, Klima-NGOs
+  und Expertenrat für Klimafragen (ERK) betonten, dass Gebäude- und
+  Verkehrssektor weiterhin Ziele verfehlen und Strukturbrüche
+  (Rückgang fossile Energie) einmalig sein könnten.
 why_relevant: >
   Amtliche Referenz zu deutschen THG-Emissionen. Gesetzlich verankerte
   Berichterstattung (KSG, EU ESD).

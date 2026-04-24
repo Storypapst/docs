@@ -33,6 +33,14 @@ tags:
   - forschung
   - climate-science
   - partnership
+research_log: >
+  date_start, date_end, location_city, registration_url,
+  cost_attendance_eur, call_for_papers_url, call_for_papers_deadline
+  TBD — 2026-Assembly auf tyndall.ac.uk nicht veröffentlicht.
+  Assembly ist primär Member-Only; externe Teilnahme nur über
+  gelegentliche öffentliche Konferenzen (z.B. Critical Decade 2025).
+  Als Alternativ-Anker: Royal Meteorological Society Annual Conference
+  oder Oxford Climate Forum erwägen.
 last_verified: 2026-04-23
 sources:
   - url: https://tyndall.ac.uk/

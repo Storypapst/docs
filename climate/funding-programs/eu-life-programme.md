@@ -53,6 +53,14 @@ tags:
   - klimaschutz
   - biodiversitaet
   - kreislaufwirtschaft
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct, deadline
+  variieren pro Sub-Programm und Call — nur Gesamtbudget 2026
+  (EUR 601,5 Mio.) und typische Kofinanzierungsspanne (55–75 %)
+  dokumentiert. guidelines_url, pdf_archive_path TBD. cinea.ec.europa.eu
+  lieferte bei direkter WebFetch-Abfrage HTTP 403 — Inhalte via
+  WebSearch + Pressemitteilung rekonstruiert; Detailkonditionen nur
+  via Funding-&-Tenders-Portal je Topic.
 last_verified: 2026-04-23
 sources:
   - url: https://cinea.ec.europa.eu/programmes/life_en

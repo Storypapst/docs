@@ -39,6 +39,26 @@ relevance_to_us: >
   Etabliertes Instrument in internationalen Klimadebatten (COP). Zitierbar für
   vergleichende Länderanalysen.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (Germanwatch/NewClimate-Publikation frei auf ccpi.org; interaktive Länderseiten und Rohdaten ebenfalls Open)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo:
+    - "Germanwatch Pressemitteilung, 20.11.2024"
+    - "Tagesschau (ARD), 20.11.2024"
+    - "Deutsche Welle, 20.11.2024"
+    - "Le Monde, 20.11.2024"
+    - "The Guardian, 20.11.2024"
+    - "Reuters, 20.11.2024"
+  social_resonance: "Wird jährlich zur COP vorgestellt und in Delegationsbriefings vieler Länder zitiert; nationale Medien berichten über Rangplatz des eigenen Landes."
+reception_notes: >
+  Etabliertes NGO-Ranking, methodisch von NewClimate Institute und
+  Germanwatch kontinuierlich weiterentwickelt. Von Ländern mit
+  schlechtem Ranking (Saudi-Arabien, Russland, VAE) regelmäßig
+  kritisiert, aber methodische Transparenz (Rohdaten, Indikatoren)
+  schützt Report. Einfluss auf COP-Verhandlungsdynamik schwer
+  quantifizierbar, aber als Peer-Pressure-Instrument anerkannt.
 why_relevant: >
   Wichtigstes NGO-Länderranking zur Klimaperformance, jährlich zur COP.
 research_completeness: verified

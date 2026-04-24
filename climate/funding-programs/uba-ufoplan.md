@@ -52,6 +52,12 @@ tags:
   - bmukn
   - ressortforschung
   - auftraege
+research_log: >
+  funding_min_eur, funding_max_eur, deadline, pdf_archive_path TBD — pro
+  Leistungsbeschreibung eigene Angebotsfrist, UFOPLAN ist kein Ideen-
+  Wettbewerb sondern Auftragsmarkt. Vergabeform (Auftrag statt Zuwendung,
+  100 %/0 % Eigenmittel) belegt. Zugang nur nach Registrierung auf
+  eVergabe-Portal des Bundes.
 last_verified: 2026-04-23
 sources:
   - url: https://www.umweltbundesamt.de/das-uba/was-wir-tun/forschen/ressortforschungsplan

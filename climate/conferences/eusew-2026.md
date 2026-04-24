@@ -35,6 +35,13 @@ tags:
   - energie
   - policy
   - bruxelles
+research_log: >
+  call_for_papers_deadline TBD — EU-Kommission hat ManagEnergy-Call
+  am 16.12.2025 publiziert, Einreichungsfenster nicht präzise
+  lokalisierbar. Energy-Fair-Standpreise nicht einzeln extrahierbar.
+  EU-Sustainable-Energy-Awards-Deadline 2026 in geprüften Quellen nicht
+  explizit benannt. Alle Kerndaten (Datum, Ort, Registrierung, Kosten)
+  belegt.
 last_verified: 2026-04-23
 sources:
   - url: https://cinea.ec.europa.eu/news-events/events/eusew-2026-2026-06-09_en

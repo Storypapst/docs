@@ -39,6 +39,12 @@ tags:
   - ozeanforschung
   - klimamodellierung
   - medienprofi
+research_log: >
+  TBD: systematische Social-Media-Präsenz und belastbare
+  Primärplattform-Reichweite; aktuelle Vortragshonorare/Management-
+  Konditionen. Kontakt primär institutionell (GEOMAR, Redneragentur
+  referenten.de). Fallback: GEOMAR-Profilseite, GEOMAR-News,
+  AWHamburg-Pressemitteilung.
 last_verified: 2026-04-23
 sources:
   - url: https://www.geomar.de/en/mlatif

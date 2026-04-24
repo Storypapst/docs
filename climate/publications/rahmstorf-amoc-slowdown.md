@@ -35,6 +35,24 @@ relevance_to_us: >
   ausgewogene, wissenschaftlich aktuelle AMOC-Position zu belegen, ohne die
   Ditlevsen-Kontroverse zu ignorieren.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (Oceanography-Zeitschrift Open Access; PDF frei via tos.org)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "PIK-Pressemitteilung, 10.04.2024"
+    - "The Guardian, 11.04.2024"
+    - "Der Spiegel, 11.04.2024"
+    - "Tagesschau (ARD), 11.04.2024"
+  social_resonance: "Rahmstorf veröffentlichte Artikel zusätzlich auf RealClimate-Blog; hohe Resonanz in wissenschaftlicher Klima-Community auf Mastodon (fediscience.org)."
+reception_notes: >
+  Wird in der Fachcommunity als ausgewogener Review geschätzt, der
+  Ditlevsen & Ditlevsen (2023) und van Westen et al. (2024) einordnet.
+  Keine Gegenrede; wichtige Referenz für IPCC AR7-Vorarbeiten zu
+  AMOC-Kapitel. Politisch und medial in DACH-Raum weniger zugespitzt
+  rezipiert als Ditlevsen, aber für seriöse Einordnung besser geeignet.
 why_relevant: >
   Aktuelle Referenz eines führenden deutschen Ozeanographen (PIK) zum
   AMOC-Risiko; direkt für Antragstexte zitierbar.

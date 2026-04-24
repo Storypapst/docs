@@ -50,6 +50,12 @@ tags:
   - foerderkredit
   - unternehmensfoerderung
   - klimatech
+research_log: >
+  funding_min_eur, application_url (direkter Hausbank-Antragsweg, kein
+  Direktantrag bei KfW), pdf_archive_path TBD. Kernkonditionen (max.
+  EUR 10 Mio., 100 % Finanzierungsanteil, Tilgungszuschuss Natürlicher
+  Klimaschutz) aus Merkblatt belegt. Für NGO-/Forschungsprojekte nicht
+  einschlägig — nur indirekt über Praxis-Partner.
 last_verified: 2026-04-23
 sources:
   - url: https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-und-Umwelt/F%C3%B6rderprodukte/Umweltprogramm-(240-241)/

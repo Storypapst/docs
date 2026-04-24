@@ -41,6 +41,12 @@ tags:
   - horizon-europe
   - forschung
   - grossprojekte
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct, deadline,
+  announcement_url, pdf_archive_path TBD — Topic-spezifische Angaben nur
+  pro Call über Funding & Tenders Portal (ECAS-Login). Work Programme
+  Part 8 liegt als PDF vor, aber individuelle Topics erfordern Deep-Dive.
+  NKS Cluster 5 bieten kostenlose Beratung als Fallback.
 last_verified: 2026-04-23
 sources:
   - url: https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe/cluster-5-climate-energy-and-mobility_en

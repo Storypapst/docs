@@ -46,6 +46,11 @@ tags:
   - politische-oekonomie
   - bestseller
   - scientists-for-future
+research_log: >
+  TBD: konkrete aktuelle Social-Media-Reichweite (primary_platform_reach);
+  aktueller institutioneller Hauptsitz nach Ende The New Institute (Juli
+  2021); Management-/Agentur-Konditionen. Fallback: Wikipedia, eigene
+  Website, Springer/Ullstein-Verlagsseiten.
 last_verified: 2026-04-23
 sources:
   - url: https://en.wikipedia.org/wiki/Maja_G%C3%B6pel

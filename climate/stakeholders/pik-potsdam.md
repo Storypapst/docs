@@ -34,6 +34,13 @@ tags:
   - forschung
   - leibniz
   - klimafolgen
+research_log: >
+  TBD: präzise Rolle von Bettina Hörstrup (administrative Direktorin?) aus
+  Originalseite; direkter Drittmittel-Ansprechpartner nicht öffentlich
+  auffindbar — pik-potsdam.de-Unterseiten zur Projektliste via WebFetch
+  teilweise nicht belastbar. Fallback: Leibniz-PIK-Profil und Wikipedia
+  als Sekundärquellen. Jüngste EU-Drittmittelprojekte noch nicht aus
+  PIK-Projektdatenbank extrahiert.
 last_verified: 2026-04-23
 sources:
   - url: https://www.pik-potsdam.de/en/institute/about/about

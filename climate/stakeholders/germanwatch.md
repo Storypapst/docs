@@ -31,6 +31,12 @@ tags:
   - klimapolitik
   - advocacy
   - nord-sued
+research_log: >
+  TBD: aktuelle Geschäftsführung/Vorstandsspitze von der About-Seite;
+  aktuelle Drittmittelgeber und laufende Projekte; konkrete
+  Ansprechperson für Kooperationsanfragen; affiliation_primary.
+  Direkter Zugriff auf germanwatch.org-Unterseiten nur teilweise
+  belastbar — Fallback auf Wikipedia und CCPI-Team-Seite.
 last_verified: 2026-04-23
 sources:
   - url: https://www.germanwatch.org/en/about

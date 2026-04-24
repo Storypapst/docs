@@ -36,6 +36,20 @@ relevance_to_us: >
   deutsche Öffentlichkeit; illustriert Kaskaden-Risiken. Nick Reimer wird
   parallel als Stakeholder dokumentiert (`nick-reimer`).
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (taz.de bietet freien Lesezugang; 'taz zahl ich'-Modell ist freiwillig; automatisierter Fetch liefert 403, Browser-Aufruf funktioniert)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo: []
+  social_resonance: "Keine einzelnen Zugriffszahlen öffentlich; Reimer als Kommentator in Klima-Community breit bekannt. Kolumne/Kommentar-Format ohne Breitwirkung außerhalb der taz-Leserschaft."
+reception_notes: TBD
+research_log: >
+  4,4-fach-Angabe zu Flächenbrand-Katastrophen seit 1980 zitiert
+  Sekundärstudie, Primärquelle noch zu identifizieren. taz.de per
+  automatisiertem Fetch 403; Inhalt über Such-Indices rekonstruierbar.
+  Impact-Daten für einzelne Kommentare in Tageszeitungen nicht gängig
+  erfasst — citations/press_echo TBD bewusst leer.
 why_relevant: >
   Proof-of-concept Journalismus-Eintrag aus taz.de; zitierbar für deutsche
   Klimaanpassungsdebatte.

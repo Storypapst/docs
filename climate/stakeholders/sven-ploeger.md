@@ -46,6 +46,12 @@ tags:
   - autor
   - medienprofi
   - mainstream
+research_log: >
+  TBD: Buchverkaufszahlen/Auflagenhöhe; systematische Social-Media-
+  Präsenz; konkrete personenbezogene Sendereichweite der Wetterslots
+  (Tagesschau-Umfeld); direkte Management-Adresse. Reichweite bleibt
+  TBD, da keine belastbare Einzelzahl vorhanden. Fallback: Wikipedia,
+  Piper-Autorenseite, Vortragsagenturen.
 last_verified: 2026-04-23
 sources:
   - url: https://de.wikipedia.org/wiki/Sven_Pl%C3%B6ger

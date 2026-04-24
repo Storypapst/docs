@@ -51,6 +51,13 @@ tags:
   - nki
   - kommunaler-klimaschutz
   - bundeswettbewerb
+research_log: >
+  funding_min_eur, co_funding_required_pct, deadline, guidelines_url,
+  pdf_archive_path TBD — Förderrichtlinien (Kommunalrichtlinie,
+  Transformative Klimaschutzprojekte) je eigene Quoten, im Bundesanzeiger
+  rechtsverbindlich. Ressortzuordnung NKI historisch verschoben (BMU →
+  BMWK → BMUKN 2025/2026) — Zuständigkeit Projektträger ZUG gGmbH für
+  konkreten Antrag verifizieren. Preisgeld EUR 40.000 belegt.
 last_verified: 2026-04-23
 sources:
   - url: https://www.klimaschutz.de/de/kommunaler-klimaschutz/wettbewerb-klimaaktive-kommune/2026

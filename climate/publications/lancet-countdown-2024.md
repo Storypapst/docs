@@ -39,6 +39,26 @@ relevance_to_us: >
   Grundlage für Gesundheits- und Public-Health-Anträge, auch für BMUKN-
   Förderlinien zur gesundheitlichen Klimaanpassung.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (The Lancet Open Access; Volltext frei, DOI-registriert)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "The Lancet Editorial, 30.10.2024"
+    - "The Guardian, 30.10.2024"
+    - "Tagesschau (ARD), 30.10.2024"
+    - "Süddeutsche Zeitung, 30.10.2024"
+    - "BBC News, 30.10.2024"
+    - "Deutsches Ärzteblatt, 31.10.2024"
+  social_resonance: "Breit in Public-Health- und Klima-Communities rezipiert; Veröffentlichung vor COP29 Baku bewusst als Policy-Input platziert. WHO und medizinische Fachgesellschaften (u. a. Bundesärztekammer) referenzierten den Report."
+reception_notes: >
+  Wissenschaftlich anerkannt, keine substantielle Gegenrede. Politische
+  Resonanz: Grundlage für WHO-Positionen zu Klima und Gesundheit,
+  von BMG und EU-Kommission (DG SANTE) zitiert. Indikatoren-
+  Methodik des Lancet Countdown ist mittlerweile Quasi-Standard für
+  Klima-Gesundheits-Monitoring.
 why_relevant: >
   Standardreferenz zu Klima-Gesundheit. Open Access, peer-reviewed, jährlich.
 research_completeness: verified

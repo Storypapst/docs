@@ -37,6 +37,13 @@ tags:
   - kommunal
   - nki
   - bmukn
+research_log: >
+  registration_url, call_for_papers_url, call_for_papers_deadline TBD —
+  detaillierte Sessionplanung, Registrierungs-URL und CfP-Strukturen
+  für 2026 auf Save-the-Date-Seite noch nicht verlinkt. Namenshinweis:
+  "Kommunale Klimakonferenz" statt "Bundeskongress zur NKI" — letzterer
+  eher umgangssprachlich. Kostenmodell (kostenfrei, NKI-gefördert) aus
+  2025er Ausgabe übertragen, 2026 vor Anmeldung bestätigen.
 last_verified: 2026-04-23
 sources:
   - url: https://www.klimaschutz.de/de/aktuelles/veranstaltungen/save-date-kommunale-klimakonferenz-2026

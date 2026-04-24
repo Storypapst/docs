@@ -33,6 +33,11 @@ tags:
   - ngo-nah
   - klimapolitik
   - ecornet
+research_log: >
+  TBD: offizielle Pressestellen-E-Mail/-Telefonnummer aus oeko.de/presse
+  (WebFetch 403); vollständige Vorstandsliste 2025/2026; Liste laufender
+  EU-/UBA-Projekte mit Ko-Antragsteller-Potenzial. Fallback: Öko-
+  Pressemitteilungen, Wikipedia und Team-Seite.
 last_verified: 2026-04-23
 sources:
   - url: https://www.oeko.de/news/pressemeldungen/oeko-institut-jan-peter-schemmel-neuer-sprecher-der-geschaeftsfuehrung

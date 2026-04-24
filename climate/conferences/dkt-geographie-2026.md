@@ -36,6 +36,13 @@ tags:
   - geographie
   - forschung
   - ersatz
+research_log: >
+  Ursprungsticket DKG 2026 existiert nicht — DKG findet 2-jährig statt,
+  nächste Ausgabe DKG '27 in Bonn. date_start, date_end,
+  registration_url, cost_attendance_eur, call_for_papers_url,
+  call_for_papers_deadline TBD — DGfG-Seite hat zum Recherchezeitpunkt
+  nur Ort, kein Datum, keinen CfP. Für 2026 separate Prüfung von AK-
+  Tagungen, HGG, IAG-Regionalkonferenzen nötig.
 last_verified: 2026-04-23
 sources:
   - url: https://www.dgfg.org/ueber-uns/kongresse/

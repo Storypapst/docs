@@ -30,6 +30,12 @@ tags:
   - naturschutz
   - klimapolitik
   - foe
+research_log: >
+  TBD: konkrete Pressesprecher:innen und Pressestellen-E-Mail auf bund.net;
+  zuständiges Referat für EU-Projekt-Kooperationen; vollständige
+  Vorstandsliste 2026 mit Ressortzuschnitten. WebFetch der
+  bund.net-Unterseiten nicht vollständig belastbar — Fallback auf
+  Lobbyregister (Kontakt/Adresse) und Verbandsbüro für Vorsitzwahl 2025.
 last_verified: 2026-04-23
 sources:
   - url: https://www.bund.net/ueber-uns/organisation/vorstand/vorsitzender/

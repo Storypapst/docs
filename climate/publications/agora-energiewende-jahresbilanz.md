@@ -36,6 +36,24 @@ relevance_to_us: >
   Bestand) zum Stand der deutschen Energiewende. Zentrale Datenquelle in
   Klimadebatten, einflussreich in Berliner Politik-Ökosystem.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (Agora-Report und Pressematerial frei auf agora-energiewende.de)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo:
+    - "Agora Pressemitteilung, 07.01.2025"
+    - "Tagesschau (ARD), 07.01.2025"
+    - "FAZ, 07.01.2025"
+    - "Süddeutsche Zeitung, 07.01.2025"
+    - "Der Spiegel, 07.01.2025"
+  social_resonance: "Jährlicher Agora-Report ist zentrale Datenquelle in deutscher Energiewende-Debatte; Werte werden regelmäßig vor UBA-Finaldaten zitiert. Breite Resonanz in Bundesregierung, Bundestags-Fraktionen und Wirtschaftspresse."
+reception_notes: >
+  Agora-Werte werden teils als politisch gefärbt kritisiert
+  (Think-Tank-Auftraggeber Stiftung Mercator/ECF) — methodisch aber
+  robust dokumentiert und kohärent mit UBA-Finaldaten, die ca. 2-3
+  Wochen später veröffentlicht werden. Kein wissenschaftlicher Konter;
+  Report wird als Standard-Jahresreview gesetzt.
 why_relevant: >
   Wichtigster deutscher Think-Tank-Jahresbericht zur Energiewende, einflussreich
   in Bundespolitik und Medien.
@@ -45,6 +63,12 @@ tags:
   - energiewende
   - deutschland
   - jahresbilanz
+research_log: >
+  doi TBD — Agora-Reports haben teils keine DOI-Registrierung.
+  Autor:innenliste aus Pressemitteilung abgeleitet (Müller, Graichen,
+  Peter, Analyse-Team), Primärzuordnung im Volltext noch zu
+  verifizieren. citations: TBD (Agora-NGO-Reports werden selten
+  klassisch zitiert; Impact über Medien-Echo belegt).
 last_verified: 2026-04-23
 sources:
   - url: https://www.agora-energiewende.de/publikationen/die-energiewende-in-deutschland-stand-der-dinge-2024

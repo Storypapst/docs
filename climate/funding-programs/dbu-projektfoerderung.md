@@ -42,6 +42,12 @@ tags:
   - stiftung
   - bundesstiftung
   - themenoffen
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct TBD — DBU
+  setzt keine formale Obergrenze, Einzelfallentscheidung. announcement_url
+  und pdf_archive_path TBD. Vollständige Liste aller 11 thematischen
+  Förderbereiche aus Förderleitlinien-PDF ist noch zu extrahieren.
+  Fallback: Umweltpakt-Bayern-Förderfibel und Wikipedia.
 last_verified: 2026-04-23
 sources:
   - url: https://www.dbu.de/en/promotion/project-funding/

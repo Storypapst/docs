@@ -33,6 +33,13 @@ tags:
   - thinktank
   - klimapolitik
   - klimaoekonomie
+research_log: >
+  TBD: aktuelle Geschäftsführung nach PIK-Integration im Detail;
+  allgemeines Kontakt-Postfach/Web-Formular auf mcc-berlin.net; Liste
+  laufender EU-Projekte (ggf. via PIK-Drittmittelbüro erfragen).
+  WebFetch auf mcc-berlin.net lieferte 403 — Fallback auf
+  Stiftung-Mercator-Pressemitteilungen, Wikipedia und PIK-Research-
+  Domain-Seite.
 last_verified: 2026-04-23
 sources:
   - url: https://en.wikipedia.org/wiki/Mercator_Research_Institute_on_Global_Commons_and_Climate_Change

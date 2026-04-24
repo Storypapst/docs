@@ -33,6 +33,27 @@ relevance_to_us: >
   nationale Anpassungsstrategien. Starke Zitierreferenz für Anträge im Bereich
   Klimaanpassung, Gesundheit, Infrastruktur.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (EEA-Publikation unter eigener Open-Access-Policy; Volltext frei, DOI-registriert)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  altmetric_score: TBD
+  press_echo:
+    - "EEA Pressemitteilung, 11.03.2024"
+    - "The Guardian, 11.03.2024"
+    - "Tagesschau (ARD), 11.03.2024"
+    - "Der Spiegel, 11.03.2024"
+    - "Le Monde, 11.03.2024"
+    - "Politico Europe, 11.03.2024"
+  social_resonance: "Als erste europäische Klimarisikobewertung breit in EU-Policy-Debatten rezipiert; EU-Kommission nutzte EUCRA direkt als Grundlage für die EU-Adaptation-Mitteilung (März 2024)."
+reception_notes: >
+  Wissenschaftlich unstrittig akzeptiert; von Mitgliedstaaten-
+  Regierungen (u.a. Bundesregierung, französisches Ökologie-Ministerium)
+  als Grundlage für nationale Anpassungsstrategien aufgegriffen.
+  Klima-NGOs (CAN Europe, Germanwatch) forderten in Reaktion
+  verbindlichere EU-Anpassungsvorgaben. Folge-Report voraussichtlich
+  2028 (gemäß EU Climate Law Art. 5a).
 why_relevant: >
   Meist zitiertes EU-Agency-Dokument 2024 zu Klimarisiken. Referenz für
   Anpassungspolitik.

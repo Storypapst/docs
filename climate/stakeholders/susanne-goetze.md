@@ -50,6 +50,12 @@ tags:
   - lobby
   - buchautorin
 linked_publications: []
+research_log: >
+  TBD: direkte E-Mail (nur Kontaktformular auf Website); Social-Media-
+  Profile und Reichweite; linked_publications (SPIEGEL-Artikel und
+  Buchveröffentlichungen könnten via Publications-Subagent ergänzt
+  werden). Fallback: susannegoetze.de, oekom/Piper/Rowohlt-Verlag,
+  Universität Leipzig, DFJV-Interview.
 last_verified: 2026-04-23
 sources:
   - url: https://susannegoetze.de/

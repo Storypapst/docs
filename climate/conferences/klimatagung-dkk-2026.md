@@ -35,6 +35,13 @@ tags:
   - klimaforschung
   - anpassung
   - gerechtigkeit
+research_log: >
+  cost_attendance_eur TBD — auf Info-Seite kein Preis ausgewiesen,
+  DKK-Jahrestagungen historisch kostenfrei, aber vor Einschreibung via
+  Anmeldeformular zu bestätigen. call_for_papers_url/-deadline TBD —
+  Programm kuratiert durch DKK-Geschäftsstelle, kein öffentlicher CfP.
+  Ursprüngliche Auftragsformulierung nannte Berlin als Ort — korrekt ist
+  Frankfurt am Main (Senckenberg).
 last_verified: 2026-04-23
 sources:
   - url: https://www.deutsches-klima-konsortium.de/news/dkk-jahrestagung-2026/

@@ -47,6 +47,11 @@ tags:
   - bundesverdienstkreuz
 linked_publications:
   - klimareporter-reimer-aktuell
+research_log: >
+  TBD: direkte E-Mail Joachim Wille; Social-Media-Profile und Reichweite
+  (tritt primär über Print/Online-Redaktionstexte auf). linked_publications
+  vorläufig via klimareporter-reimer-aktuell (gemeinsames Kernmedium);
+  separater FR-/movum-Publications-Eintrag noch nicht angelegt.
 last_verified: 2026-04-23
 sources:
   - url: https://klimareporter.de/ueber-klimareporter

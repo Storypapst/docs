@@ -47,6 +47,13 @@ tags:
   - autorin
   - podcast
   - gen-z
+research_log: >
+  TBD: konkrete aktuelle Follower-Zahlen auf Instagram/TikTok/Threads
+  (primary_platform_reach); offizieller Management-/Pressekontakt;
+  Kooperationsformate mit FFF als Organisation (FFF-Regelwerke separat
+  zu recherchieren); Podcast-URL "1,5 Grad". Reichweite konservativ als
+  TBD geführt, um keine veralteten Zahlen zu zitieren. Fallback:
+  Wikipedia, TED, Harvard International Review.
 last_verified: 2026-04-23
 sources:
   - url: https://en.wikipedia.org/wiki/Luisa_Neubauer

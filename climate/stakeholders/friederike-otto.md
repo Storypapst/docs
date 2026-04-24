@@ -44,6 +44,12 @@ tags:
   - attributionsforschung
   - extremwetter
   - medienprofi
+research_log: >
+  TBD: konkrete Social-Media-Reichweiten; Redneragentur/persönlicher
+  Management-Kontakt; aktueller Rolle-/Titelstand am Imperial (ggf.
+  Beförderung zu Professor:in). Fallback-Quellen: Wikipedia,
+  Imperial-Profil, WWA-About-Seite, WIRED-Porträt. Reichweite wird
+  konservativ als TBD geführt statt geschätzt.
 last_verified: 2026-04-23
 sources:
   - url: https://en.wikipedia.org/wiki/Friederike_Otto

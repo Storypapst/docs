@@ -50,6 +50,12 @@ tags:
   - accelerator
   - startups
   - klimatech
+research_log: >
+  funding_min_eur, funding_max_eur, co_funding_required_pct, deadline
+  pro Teilprogramm unterschiedlich — einzig Catalyse NEB 2026 mit
+  EUR 22.000 Cash/Team konkret belegt. guidelines_url, pdf_archive_path
+  TBD. Für klassische NGO-/Forschungsarbeit nicht direkt einschlägig,
+  relevant vor allem als Kanal für unternehmerische Partner.
 last_verified: 2026-04-23
 sources:
   - url: https://www.climate-kic.org/

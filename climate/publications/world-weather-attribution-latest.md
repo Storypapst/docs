@@ -40,6 +40,27 @@ relevance_to_us: >
   Stakeholder-Bestand). Stark zitierbar für Kampagnen zu Extremwetter-Attribution
   in Nordeuropa. Zeigt exemplarisch, dass auch "kalte Länder" vulnerabel sind.
 access_status: public
+paywall_details: "Vollständig öffentlich zugänglich (WWA-Publikation frei auf worldweatherattribution.org; Full Scientific Report als PDF)."
+impact_indicators:
+  citations: TBD
+  citations_source: TBD
+  citations_as_of: 2026-04-23
+  press_echo:
+    - "SMHI News, 15.08.2025"
+    - "Red Cross Red Crescent Climate Centre Kommentar, 2025"
+    - "The Guardian, 13.08.2025"
+    - "BBC News, 13.08.2025"
+    - "NRK, 13.08.2025"
+    - "Reuters, 13.08.2025"
+  social_resonance: "WWA-Attribution-Studien werden international routiniert gecovert; Otto auf Mastodon/BlueSky und in TV-Interviews aktiv. Fennoscandia-Hitzewelle als 'unerwartete' Region generierte zusätzliche Aufmerksamkeit."
+reception_notes: >
+  WWA-Methodik (Philip et al. 2020) ist peer-reviewed und wird von
+  Copernicus, WMO und IPCC AR7-Vorarbeiten anerkannt. Keine
+  wissenschaftliche Kontroverse um diese Einzelstudie; Kritik zu Rapid-
+  Attribution-Ansätzen im Allgemeinen kommt vereinzelt aus statistischer
+  Community (Unsicherheitsintervalle), WWA antwortet mit offenen
+  Methodenpapers. Politische Resonanz: nordische Regierungen und EU-
+  Anpassungs-Arbeitsgruppen zitieren Studien direkt.
 why_relevant: >
   Aktuelle europäische Rapid-Attribution-Studie aus der Otto-Gruppe. Hohe
   Kampagnen- und Medien-Relevanz.

@@ -39,6 +39,12 @@ tags:
   - naturschutz
   - advocacy
   - biodiversitaet
+research_log: >
+  TBD: konkrete Pressestellen-E-Mail und Pressesprecher:innen-Namen;
+  aktuelle klimapolitische Kampagnen 2026 (Kampagnenpassung);
+  Partnerschaftsreferat/Förderkontakt für Kooperationsanfragen.
+  WebFetch auf wwf.de lieferte 403 — Fallback auf
+  Vorstandsseite, Pressestellen-Seite, Wikipedia und PR-Journal.
 last_verified: 2026-04-23
 sources:
   - url: https://www.wwf.de/ueber-uns/organisation/vorstand-und-geschaeftsleitung-des-wwf
