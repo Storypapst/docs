@@ -25,8 +25,23 @@ key_finding: >
 relevance_to_us: >
   <Warum für uns zitierbar? Konkret mit Blick auf Kampagnen-/Antragsthemen.>
 access_status: <public|paywall|abstract_only|login_blocked>
+paywall_details: <nur wenn paywall/abstract_only: welches System, Kosten, Beschaffungsweg>
+impact_indicators:
+  citations: <Zahl oder TBD>
+  citations_source: <URL oder TBD>
+  citations_as_of: YYYY-MM-DD
+  altmetric_score: <Zahl oder TBD>
+  altmetric_source: <URL oder TBD>
+  press_echo:
+    - "<Medium, Datum>"
+  social_resonance: <kurze Bewertung oder TBD>
+reception_notes: >
+  <Freitext zu Rezeption, Debatte, Nachfolge-Arbeiten>
 why_relevant: <1–2 Sätze — kurz, für das allgemeine Relevanzfeld>
 research_completeness: <stub|partial|verified>
+research_log: >
+  <Pflicht bei partial/stub: welche Felder TBD, warum, was wurde versucht>
+
 tags:
   - <tag>
 last_verified: YYYY-MM-DD

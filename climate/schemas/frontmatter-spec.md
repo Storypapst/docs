@@ -17,6 +17,17 @@ NoCoDB-kompatibel), Feldwerte und Fließtext sind **deutsch**.
 7. **Teilinformationen sind wertvoll**: Lieber ein `partial`-Eintrag mit
    belegten Fakten als ein leerer Eintrag oder ein halluzinierter
    Volldatensatz. Der Status `research_completeness` macht das sichtbar.
+8. **Automatische Eskalation bei Blockern**: Wenn ein Primärzugriff
+   fehlschlägt (403, Paywall, Login-Wall, Redirect-Loop, Suchfehler),
+   wird *automatisch* mindestens ein alternativer Weg versucht:
+   Archive.org-Snapshot, Wikidata, Google Scholar, Crossref, Semantic
+   Scholar, Verlag-Pressemitteilung, Sekundärquelle. Bei komplexen
+   Fällen wird ein Subagent mit dem Alternativauftrag gestartet. Erst
+   wenn auch das fehlschlägt, wird das Feld `TBD` gesetzt — mit
+   Eintrag im `research_log`, der die Versuchskette beschreibt.
+9. **`research_log` ist Pflicht bei `partial` und `stub`**: Das Feld
+   erklärt in Prosa, welche Lücken warum bestehen und welche Wege
+   versucht wurden. Bei `verified` darf es fehlen.
 
 ---
 
@@ -31,6 +42,7 @@ NoCoDB-kompatibel), Feldwerte und Fließtext sind **deutsch**.
 | `sources`       | list       | ja      | Liste aus `{url, title, accessed}`                 |
 | `tags`          | list       | nein    | Freie Tags für Kategorisierung und Filter          |
 | `research_completeness` | enum | ja   | `stub` (Name + 1 Quelle) \| `partial` (Kernfelder belegt, Lücken bekannt) \| `verified` (alle Pflichtfelder belegt) |
+| `research_log`  | string     | bedingt | Prosa: welche TBDs bestehen, was wurde versucht, warum es scheiterte. **Pflicht wenn `research_completeness != verified`.** |
 | `why_relevant`  | string     | ja      | 1–3 Sätze evidenzbasierte Kernbegründung: warum relevant für uns |
 
 ## Stakeholder (`entity_type: stakeholder`)
@@ -101,14 +113,33 @@ veraltet und muss neu verifiziert werden.
 ## Partner Organization (`entity_type: partner_org`)
 
 Shortlist kuratierter starker Partner. Technisch ein Stakeholder mit
-Zusatzfeldern:
+Zusatzfeldern — die Methodik (was ist ein guter Partner, Workflow von
+Ansprache bis Co-Application) steht in
+`climate/partner-organizations-workflow.md`.
 
-| Feld                   | Typ    | Pflicht | Beschreibung                                        |
-|------------------------|--------|---------|-----------------------------------------------------|
-| `linked_stakeholder`   | string | ja      | `id` des zugehörigen Stakeholder-Dokuments          |
-| `collaboration_type`   | list   | ja      | z. B. `["Co-Antrag", "Fachbeirat", "Dissemination"]`|
-| `past_joint_projects`  | list   | nein    | Nur mit Quelle                                      |
-| `contact_established`  | boolean| ja      | Ob bereits Kontakt besteht                          |
+| Feld                   | Typ     | Pflicht | Beschreibung                                        |
+|------------------------|---------|---------|-----------------------------------------------------|
+| `linked_stakeholder`   | string  | ja      | `id` des zugehörigen Stakeholder-Dokuments          |
+| `partner_tier`         | enum    | ja      | `core` (stabile Kooperation) \| `extended` (gelegentlich) \| `opportunistic` (noch nie, aber passt thematisch) |
+| `partner_category`     | enum    | ja      | `co_applicant` \| `endorser` \| `dissemination` \| `advisory` \| `subcontractor` \| `funder_gateway` |
+| `collaboration_type`   | list    | ja      | Konkrete Rollen im Antrag (z. B. `["Co-Antrag", "Fachbeirat", "Dissemination"]`) |
+| `readiness_indicators` | map     | ja      | Strukturiert, siehe Beispiel unten                  |
+| `access_channel`       | string  | ja      | Wie kommt man ran: bestehender Kontakt / Kaltakquise / über Vermittler X |
+| `past_joint_projects`  | list    | nein    | Nur mit Quelle                                      |
+| `track_record_joint`   | list    | nein    | Bisherige eigene Kooperationen mit dieser Organisation |
+| `contact_established`  | boolean | ja      | Ob bereits Kontakt besteht                          |
+
+### Beispiel `readiness_indicators`
+
+```yaml
+readiness_indicators:
+  eu_grant_track_record: true          # hat als Lead/Partner Horizon/LIFE eingeworben
+  de_grant_track_record: true          # BMBF/BMUKN/DBU erfahren
+  admin_capacity: high                 # high | medium | low | unknown
+  signature_ready: true                # kann zeichnungsfähige LOIs/MoUs schnell liefern
+  language_capacity: [de, en]          # Antrags-/Kommunikationssprachen
+  staff_fte_dedicated: "2–5 FTE"       # grobe Kapazität
+```
 
 ## Publication (`entity_type: publication`)
 
@@ -132,9 +163,28 @@ Journalismus-Artikel in einer Tabelle. Unterscheidung via `publication_type`.
 | `key_finding`           | string  | ja      | 1–3 Sätze Kernaussage, belegt aus Abstract/Executive Summary |
 | `relevance_to_us`       | string  | ja      | Warum für unsere Kampagnen/Anträge zitierbar        |
 | `access_status`         | enum    | ja      | `public` \| `paywall` \| `abstract_only` \| `login_blocked` |
+| `paywall_details`       | string  | bedingt | Bei `paywall` oder `abstract_only` Pflicht: welches System (€/Artikel, Abo, Verlagsbibliothek, institutioneller Zugang), plus Hinweis zur Beschaffung |
+| `impact_indicators`     | map     | nein    | Strukturierte Rezeption: `citations` (Zahl), `citations_source` (URL), `altmetric_score`, `press_echo` (Liste von Medien), `social_resonance` (kurze Bewertung) — jeweils mit Quelle |
+| `reception_notes`       | string  | nein    | Freitext: Kontroverse, Widerlegung, Nachfolge-Arbeiten, öffentliche Debatte   |
 
 Bei Paywalled-Artikeln: `key_finding` stützt sich ausschließlich auf Abstract
 oder Pressemitteilung — keine Spekulation über Volltext-Inhalt.
+
+### Beispiel `impact_indicators`
+
+```yaml
+impact_indicators:
+  citations: 1284
+  citations_source: https://scholar.google.com/scholar?cites=...
+  citations_as_of: 2026-04-23
+  altmetric_score: 3421
+  altmetric_source: https://www.altmetric.com/details/...
+  press_echo:
+    - "The Guardian, 14.09.2023"
+    - "Süddeutsche Zeitung, 15.09.2023"
+    - "Nature News, 13.09.2023"
+  social_resonance: "Starke Resonanz in wissenschafts-kommunizierender Community auf Mastodon; von Klimawissenschaftler:innen breit geteilt"
+```
 
 ## Conference (`entity_type: conference`)
 
